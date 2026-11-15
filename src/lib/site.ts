@@ -19,7 +19,7 @@ export const SITE = {
   artSeed: '0xa11ce',
   stats: {
     generators: 1075,
-    tests: 19797,
+    tests: 19945,
     crates: 1096,
     profiles: 10,
   },
