@@ -1,19 +1,53 @@
 ---
+import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
+import GeneratorCard from '../components/GeneratorCard.astro';
+import { CATEGORY_BLURBS, LANE_ORDER, LANE_SLUGS, SITE } from '../lib/site';
 
 const title = 'Page not found — Lakolam';
 const description = 'This path leads nowhere. Every maze here has exactly one solution — this page is not on it.';
+
+// Lane names as people browse for them.
+const LANE_NAMES: Record<string, string> = {
+  design: 'Designs',
+  colouring: 'Colouring pages',
+  craft: 'Crafts',
+  game: 'Games',
+  printable: 'Printables',
+  maze: 'Mazes',
+  puzzle: 'Logic puzzles',
+  word: 'Word puzzles',
+  maths: 'Maths',
+  paper: 'Paper',
+};
+
+// A few number puzzles, for visitors who followed a stale link to one.
+// Only ids still in the collection are shown, so a withdrawn one drops out.
+const PICKS = ['kakuro', 'kenken', 'crossmath', 'numberpyramid', 'mathsquare', 'sumsearch'];
+const all = await getCollection('generators');
+const byId = new Map(all.map((g) => [g.id, g]));
+const picks = PICKS.map((id) => byId.get(id)).filter((g) => g !== undefined);
+const counts = new Map<string, number>();
+for (const g of all) counts.set(g.data.category, (counts.get(g.data.category) ?? 0) + 1);
+
+const more = [
+  { href: '/generators/', label: 'All generators', note: `All ${SITE.stats.generators.toLocaleString('en-GB')}, searchable` },
+  { href: SITE.studio, label: 'Open the studio', note: 'Make a page in your browser and download it' },
+  { href: '/mcp/', label: 'MCP server', note: 'Use Lakolam from Claude and other AI assistants' },
+  { href: '/about/', label: 'About Lakolam', note: 'How the engine works and who makes it' },
+];
 ---
 
 <Base title={title} description={description} robots="noindex, follow" markdownTwin={false}>
-  <div class="mx-auto flex max-w-3xl flex-col items-center px-4 py-24 text-center sm:px-6">
+  <div class="mx-auto flex max-w-3xl flex-col items-center px-4 pt-24 pb-12 text-center sm:px-6">
     <p class="text-accent font-mono text-sm">404</p>
     <h1 class="mt-3 text-3xl font-bold tracking-tight">Dead end</h1>
     <p class="text-ink-muted mt-3 max-w-md leading-relaxed">
       Every maze we generate has exactly one path to the goal — and this page
-      isn't on it. Back up and try a different corridor.
+      isn't on it. It may have moved or been taken down. Try one of the
+      corridors below.
     </p>
-    <div class="mt-8 flex gap-3">
+    <div class="mt-8 flex flex-wrap justify-center gap-3">
       <a href="/" class="bg-accent hover:bg-accent-strong text-surface rounded-lg px-5 py-2.5 text-sm font-semibold no-underline transition-colors">
         Back to the entrance
       </a>
@@ -21,5 +55,61 @@ const description = 'This path leads nowhere. Every maze here has exactly one so
         Browse generators
       </a>
     </div>
+  </div>
+
+  <div class="mx-auto max-w-6xl space-y-16 px-4 pb-24 sm:px-6">
+    {
+      picks.length > 0 && (
+        <section aria-labelledby="nf-numbers">
+          <h2 id="nf-numbers" class="text-xl font-semibold tracking-tight">Looking for a number puzzle?</h2>
+          <p class="text-ink-muted mt-1 text-sm">Each one proven to have exactly one solution, with an answer key.</p>
+          <div class="mt-5 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6">
+            {picks.map((g) => <GeneratorCard id={g.id} title={g.data.title} blurb={g.data.blurb} />)}
+          </div>
+          <p class="mt-4 text-sm">
+            <a href="/maths/" class="text-accent hover:text-accent-strong">All maths worksheets and number puzzles →</a>
+          </p>
+        </section>
+      )
+    }
+
+    <section aria-labelledby="nf-lanes">
+      <h2 id="nf-lanes" class="text-xl font-semibold tracking-tight">Browse by kind</h2>
+      <ul class="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        {
+          LANE_ORDER.map((cat) => (
+            <li>
+              <a
+                href={`/${LANE_SLUGS[cat]}/`}
+                class="border-line bg-surface-raised hover:border-accent-dim block h-full rounded-xl border p-4 no-underline transition-colors"
+              >
+                <span class="text-ink font-medium">{LANE_NAMES[cat]}</span>
+                {counts.has(cat) && <span class="text-ink-muted ml-2 font-mono text-xs">{counts.get(cat)}</span>}
+                <span class="text-ink-muted mt-1 block text-sm leading-snug">{CATEGORY_BLURBS[cat]}</span>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+
+    <section aria-labelledby="nf-more">
+      <h2 id="nf-more" class="text-xl font-semibold tracking-tight">Elsewhere on Lakolam</h2>
+      <ul class="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        {
+          more.map((m) => (
+            <li>
+              <a
+                href={m.href}
+                class="border-line hover:border-accent-dim block h-full rounded-xl border p-4 no-underline transition-colors"
+              >
+                <span class="text-ink font-medium">{m.label}</span>
+                <span class="text-ink-muted mt-1 block text-sm leading-snug">{m.note}</span>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
   </div>
 </Base>
