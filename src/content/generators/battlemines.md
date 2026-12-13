@@ -4,7 +4,7 @@ blurb: "Battlemines — hide the fleet so every number counts the ship segments 
 category: puzzle
 version: "1.0.0"
 ---
-Find the hidden fleet. There are no counts along the edges, only Minesweeper numbers.
+Find the hidden fleet. There are no counts along the edges, only mine-counting numbers.
 
 ## What it is
 
@@ -34,9 +34,9 @@ breaks. Then it must be water.
 
 ## Purpose
 
-Battleships without the row and column totals. The whole puzzle rests on
-local counts, so it reads like Minesweeper but solves like a fleet puzzle.
-It sits next to `battleships` and `minesweeper` in a puzzle book and gives
+Bimaru without the row and column totals. The whole puzzle rests on
+local counts, so it reads like a mine-counting game but solves like a fleet puzzle.
+It sits next to `bimaru` and `minefield` in a puzzle book and gives
 the solver a third way of thinking about the same ships.
 
 ## History
@@ -44,8 +44,9 @@ the solver a third way of thinking about the same ships.
 Battlemines is a World Puzzle Championship genre. It appeared at the 1999
 WPC in Budapest, and it has since become a staple of puzzle archives:
 Otto Janko's collection alone holds about 240 of them. It joins two older
-traditions, the pencil-and-paper Battleships game (Bimaru, from the 1980s)
-and the Minesweeper number clue.
+traditions: the fleet-placement puzzle, Bimaru, which grew from an old
+pencil-and-paper game in the 1980s, and the number clue of mine-counting
+games.
 
 ## This implementation
 

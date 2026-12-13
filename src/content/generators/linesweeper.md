@@ -4,7 +4,7 @@ blurb: "Linesweeper — one loop past the numbers; each number counts the loop c
 category: puzzle
 version: "1.0.0"
 ---
-One loop, counted like a minesweeper board: every number says how much of
+One loop, counted like a mine-counting board: every number says how much of
 the loop runs around it.
 
 ## What it is
@@ -33,8 +33,8 @@ dead-end cell (with only one open neighbour) can never be on the loop.
 
 ## Purpose
 
-A loop puzzle with a minesweeper twist that anyone who has played the
-computer game picks up at once. It practises counting around a cell and
+A loop puzzle with a mine-counting twist that anyone who has played a
+mine-counting computer game picks up at once. It practises counting around a cell and
 the classic loop habits — no dead ends, no early closing — and rewards
 reasoning about how the loop must hang together as one piece.
 

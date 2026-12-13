@@ -1,6 +1,6 @@
 ---
-title: "Ndebele Wall Painting"
-blurb: "A wall painting in the manner of Ndebele house painting: mirror-symmetric panels of stepped motifs, every field outlined in black"
+title: "Ndebele-Style Wall Painting"
+blurb: "An Ndebele-style wall painting: mirror-symmetric panels of stepped motifs, every field outlined in black"
 category: design
 version: "1.0.0"
 ---
@@ -28,7 +28,8 @@ mirror image always do.
 ## Purpose
 
 A strong, cheerful page about symmetry, colour and the stepped geometry of a
-living mural tradition.
+living mural tradition. It is a drawing inspired by Ndebele wall painting,
+not a painting by an Ndebele artist.
 
 ## History
 

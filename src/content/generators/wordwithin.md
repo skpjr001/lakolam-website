@@ -36,9 +36,9 @@ the longest?) or a quiet solo challenge.
 
 ## History
 
-The format comes from Wordiply, a daily word game launched by The
-Guardian in 2022, in which players get a few tries to find the longest
-word containing the day's letter combination. Finding words inside other
+The format became popular as a daily online word game in 2022, in which
+players get a few tries to find the longest word containing the day's
+letter combination. Finding words inside other
 words is much older — a staple of word games and spelling lessons — but
 the longest-word scoring turns it into a game.
 

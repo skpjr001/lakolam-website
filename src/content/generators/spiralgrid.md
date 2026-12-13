@@ -42,7 +42,7 @@ into equal parts, for spiral calendars, timelines and board-game tracks.
 ## Purpose
 
 Spiral paper is for spiral poems and handwriting practice, mindful
-colouring and zentangle-style art, drawing lessons on curves and growth,
+colouring and repeating-pattern doodle art, drawing lessons on curves and growth,
 maths lessons on the difference between adding a fixed amount each turn
 (Archimedean) and multiplying by a fixed ratio (logarithmic), and design
 work with the golden spiral. In a book, a few spiral pages make an art or

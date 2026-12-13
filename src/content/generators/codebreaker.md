@@ -49,15 +49,15 @@ telling you something.
 Logical deduction with a small, concrete search space: reading clues
 carefully, ruling things out, and combining two facts to reach a third.
 It suits brain-training books for adults, classroom logic lessons and
-anyone who enjoyed Mastermind.
+anyone who enjoys code-guessing games.
 
 ## History
 
 Bagels — also called Pico, Fermi, Bagels — is a pencil-and-paper guessing
 game for two players that was among the early computer games distributed in
-BASIC in the 1970s. Mastermind, the board game with coloured pegs invented
-by Mordecai Meirowitz, was published in 1970 and has a numbers variant often
-called Bulls and Cows, a game much older than the board game. The
+BASIC in the 1970s. A code-breaking board game with coloured pegs, published
+in 1970, made the idea famous; its numbers form, often called Bulls and Cows,
+is a pencil-and-paper game much older than the board game. The
 "crack the lock code" form, where the guesses are fixed and printed with
 sentence clues, became a widely shared puzzle image online.
 

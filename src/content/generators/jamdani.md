@@ -1,5 +1,5 @@
 ---
-title: "Jamdani Muslin"
+title: "Jamdani-Style Muslin"
 blurb: "Jamdani-style muslin in the manner of Bengal: extra-weft butis floating on a sheer ground, in half-drop or tercha lines, with mirrored borders and an end panel"
 category: design
 version: "1.0.0"
@@ -41,7 +41,8 @@ outline round every motif.
 
 A celebration of a weaving tradition, and of how much can be drawn with
 nothing but a grid of threads: a lesson in pixel art that is centuries
-older than the pixel. For looking at, for designing your own butis on
+older than the pixel. It is a drawing inspired by the tradition, not
+handwoven jamdani or a design from any weaver. For looking at, for designing your own butis on
 squared paper, and for colouring.
 
 ## History

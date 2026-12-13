@@ -23,10 +23,10 @@ elimination.
 
 ## Purpose
 
-"Cross math" books sell in series on KDP for both children and adults, and
+"Cross math" books sell in series for both children and adults, and
 classroom worksheets use the same format for arithmetic practice with a
 puzzle's pull. It rounds out the kids-maths lane (`numberpyramid`,
-`magicsquare`, `sujiko`) with the four operations and a unique answer.
+`magicsquare`, `circlesums`) with the four operations and a unique answer.
 
 ## History
 

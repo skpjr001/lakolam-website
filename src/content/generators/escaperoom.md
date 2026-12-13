@@ -2,7 +2,7 @@
 title: "Escape Room"
 blurb: "Paper escape room — four to six proven mini puzzles, each giving one symbol of the code that opens the final lock"
 category: puzzle
-version: "1.1.0"
+version: "1.2.0"
 ---
 Four to six small puzzles on one page. Every one you solve gives you one
 symbol of the code that opens the final lock.
@@ -10,7 +10,7 @@ symbol of the code that opens the final lock.
 ## What it is
 
 A paper escape room. The page holds four, five or six locks, each a small
-puzzle: a mini sudoku, a sujiko, a code breaker, a secret-message maze, a
+puzzle: a mini sudoku, a circle-sums grid, a code breaker, a secret-message maze, a
 missing-letter puzzle or a cryptogram. Under each lock a line says which part
 of its answer is the lock's symbol: the digit in the circled square, the
 second digit of the code, the fourth letter of the hidden word. Along the
@@ -38,8 +38,8 @@ the lock.
 
 ## History
 
-Escape rooms began as video games (*Crimson Room*, 2004) and became
-real-world rooms from 2007 (Takao Kato's *Real Escape Game* in Kyoto). Their
+Escape rooms began as online point-and-click games in the early 2000s and
+became real-world rooms from 2007, starting in Kyoto. Their
 paper form, puzzles whose answers open combination locks or fill in a final
 code, spread through classrooms ("breakout" lessons) and printable party kits
 in the 2010s.
@@ -59,7 +59,7 @@ in the 2010s.
   or 1 starting letters at Kids, Easy and Medium. The symbol's position is
   chosen by the seed.
 - **Solving:** each lock is solved by its own generator, which proves its
-  answer unique. The room reads the answer back. Sudoku and sujiko
+  answer unique. The room reads the answer back. Sudoku and circle-sums
   grids are read from the digits printed on the answer key (exactly one per
   cell, at the same positions as the page's givens) and checked against the
   rules: Latin rows and columns, or 1–9 once with the four corner sums. The

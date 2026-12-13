@@ -35,8 +35,8 @@ flexibility.
 Add-a-letter puzzles, also called Step Ladders or Word Pyramids, are a
 long-standing staple of children's activity books and puzzle magazines, and
 a cousin of the word ladder that Lewis Carroll published in 1879. The
-progressive anagram also appears in word games such as Scrabble, where
-players hunt for words that extend by one letter.
+progressive anagram also appears in letter-tile word games, where players
+hunt for words that extend by one letter.
 
 ## This implementation
 

@@ -1,10 +1,10 @@
 ---
 title: "Mine Sudoku"
-blurb: "Mine Sudoku — three mines in every row, column and box, found from minesweeper numbers"
+blurb: "Mine Sudoku — three mines in every row, column and box, found from neighbour counts"
 category: puzzle
 version: "1.0.0"
 ---
-Sudoku counting meets minesweeper: three mines in every row, column and
+Sudoku counting meets mine counting: three mines in every row, column and
 box, found from the numbers.
 
 ## What it is
@@ -46,16 +46,16 @@ works like a number overlapping a row.
 ## Purpose
 
 A hybrid that rewards both sudoku habits (scanning units for their quota)
-and minesweeper habits (reading neighbour counts), with very few clues on
+and mine-counting habits (reading neighbour counts), with very few clues on
 the page. A natural follow-on for solvers who enjoy Star Battle or
-Minesweeper-style puzzles.
+mine-counting puzzles.
 
 ## History
 
 Mine-placement puzzles with sudoku-style unit counts appeared in puzzle
 competitions and online puzzle collections in the 2000s and 2010s under
-several names — Lime Sudoku, Blueberry, Mine Sudoku — all built on the same
-idea: Star Battle's counting with Minesweeper's clues.
+several names, such as Lime Sudoku and Blueberry, all built on the same
+idea: Star Battle's counting with the neighbour clues of mine-counting games.
 
 ## This implementation
 

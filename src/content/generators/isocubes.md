@@ -59,8 +59,8 @@ polygon ready to colour.
 Isometric projection was formalised by William Farish in 1822 for
 engineering drawing. Oscar Reutersvärd drew the first impossible triangle of
 cubes in 1934, and Lionel and Roger Penrose published the impossible
-triangle and impossible staircase in 1958. M. C. Escher built *Waterfall*
-and *Ascending and Descending* on them. The impossible trident ("blivet")
+triangle and impossible staircase in 1958, and artists soon built famous
+prints of endless waterfalls and staircases on them. The impossible trident ("blivet")
 circulated in 1964 as a puzzle in *Mad* magazine and engineering journals.
 Tumbling blocks (also "baby blocks") is a nineteenth-century American quilt
 pattern, and the Menger sponge was described by Karl Menger in 1926.

@@ -4,8 +4,8 @@ blurb: "Interlocking tiles whose wiggly edges match exactly, laid by translation
 category: design
 version: "1.1.1"
 ---
-Interlocking tiles whose wiggly edges match exactly — Escher's construction,
-parameterised.
+Interlocking tiles whose wiggly edges match exactly — the classic
+matched-edge construction, parameterised.
 
 ## What it is
 
@@ -20,7 +20,7 @@ vertical edge must read the same upside down.
 
 Colouring pages that reward alternation: the tiles are congruent, so a
 two-colour checkerboard scheme always works, and the interlocking makes the
-figure-ground flicker that Escher pages are loved for. `wiggle` sweeps from
+figure-ground flicker that interlocking-tile art is loved for. `wiggle` sweeps from
 near-grid to deeply gripping shapes; `harmonics` adds curl.
 
 ## Purpose
@@ -36,9 +36,9 @@ that now exists is named after the incident.
 ## History
 
 Periodic tilings are ancient craft (Alhambra zellige); the mathematical
-census of the 17 wallpaper groups is Fedorov (1891). **M. C. Escher** turned
-edge-modification into an art form from the 1930s after visiting the
-Alhambra — his notebooks systematise exactly the matched-edge construction
+census of the 17 wallpaper groups is Fedorov (1891). Twentieth-century
+graphic artists, many inspired by the Alhambra, turned edge-modification
+into an art form of interlocking figures — the matched-edge construction
 this crate automates. Heesch later classified the edge-modification types.
 
 ## This implementation

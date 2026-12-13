@@ -33,14 +33,14 @@ never be shaded.
 
 ## Purpose
 
-A gentle blend of Battleships and nonograms: line arithmetic decides where
+A gentle blend of Bimaru and nonograms: line arithmetic decides where
 the clouds can be, and their rectangle shape lets each discovery spread.
 
 ## History
 
 Clouds (also called Rain Clouds, or Wolken in German) is a staple of the
 World Puzzle Federation's Puzzle Grand Prix rounds and of puzzle
-championship instruction booklets. Like Battleships it hides shapes behind
+championship instruction booklets. Like Bimaru it hides shapes behind
 row and column totals, but the shapes are rectangles of any size.
 
 ## This implementation

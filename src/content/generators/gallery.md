@@ -2,7 +2,7 @@
 title: "Gallery"
 blurb: "Gallery — procedural specimens grown from a single dot, drawn at any moment of their growth"
 category: design
-version: "1.0.0"
+version: "1.1.0"
 ---
 Specimens that grow from a single dot: draw a flower, a shell or a chair at
 any moment of its growth, or a whole sheet of one species' individuals.
@@ -92,14 +92,14 @@ can itself be the model. The gallery keeps that order with every stroke.
   the entity, its version, family, the species and pulse codes, the growth
   digest, and how many marks exist and how many are drawn.
   `technique` asks the entity for its *form* (closed regions with a tone,
-  marked edges) and redraws it with `gallery_technique::restyle`: shading
+  marked edges) and redraws it with `lako_gallery_technique::restyle`: shading
   techniques replace the entity's fills and hatching and keep its lines;
   `outline`, `dashed` and `blueprint` redraw everything from the edges.
   Regions are shaded at their own tone (flat light), with the technique's
   spacing and dashes set so that they measure its defaults in points on the
   page. The new strokes nest inside each region's growth window, so a
   restyled specimen still grows. `view` asks for the form's 3D solids and
-  re-projects them with `gallery_projection` (hidden lines removed) at a
+  re-projects them with `lako_gallery_projection` (hidden lines removed) at a
   scale that puts the scene's bounding sphere across the page; the
   projected strokes carry their own growth windows (near first). The two
   are not combined (a projection has no regions to shade). When either is

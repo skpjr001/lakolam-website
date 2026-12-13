@@ -1,6 +1,6 @@
 ---
-title: "Madhubani Kachni Painting"
-blurb: "Madhubani: Mithila-style kachni painting — paired fish, peacocks or a sun, every region filled with fine black-and-red hatching, inside double-line motif borders"
+title: "Madhubani-Style Kachni Painting"
+blurb: "Madhubani-style kachni painting in the Mithila manner — paired fish, peacocks or a sun, every region filled with fine black-and-red hatching, inside double-line motif borders"
 category: design
 version: "1.0.0"
 ---
@@ -47,7 +47,8 @@ manner.
 A celebration of one of India's best-known folk painting traditions and of
 its rules: double outlines, every space filled, patterns that change from
 region to region, and symmetric compositions with motif borders. Made for
-looking, copying and colouring.
+looking, copying and colouring. It is a drawing inspired by Madhubani art,
+not a hand-painted Madhubani work or any artist's design.
 
 ## History
 

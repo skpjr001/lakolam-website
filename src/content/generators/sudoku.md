@@ -84,10 +84,10 @@ cages reuse the kakuro sum propagator, and jigsaw is just a different partition.
 
 ## History
 
-The modern form appeared as **Number Place** in Dell Pencil Puzzles & Word
-Games (1979), designed by Howard Garns. Nikoli introduced it to Japan in 1984,
+The modern form appeared as **Number Place** in an American puzzle magazine
+(1979), designed by Howard Garns. Nikoli introduced it to Japan in 1984,
 where the name **sūdoku** ("the digits must be single") stuck. Wayne Gould's
-computer-generated puzzles in The Times (2004) started the worldwide boom.
+computer-generated puzzles in a London newspaper (2004) started the worldwide boom.
 Killer sudoku descends from Japanese "samunamupure" (sum number place); jigsaw
 variants circulate as "squiggly" or "irregular" sudoku.
 

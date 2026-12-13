@@ -1,12 +1,12 @@
 ---
 title: "Hyperbolic Tiling"
-blurb: "Regular hyperbolic tilings {p,q} in the Poincare disc, Escher Circle Limit style"
+blurb: "Regular hyperbolic tilings {p,q} in the Poincare disc, infinity in a circle"
 category: design
-version: "1.1.1"
+version: "1.2.0"
 ---
 Infinitely many identical tiles in a single circle, shrinking towards an edge
-they never reach. This is the geometry behind M. C. Escher's "Circle Limit"
-prints.
+they never reach. This is the geometry behind the famous mid-century
+woodcuts of fish and angels crowding towards the rim of a circle.
 
 ## What it is
 
@@ -41,7 +41,7 @@ the tiles get smaller and smaller towards the rim.
 
 ## Purpose
 
-A mathematically exact Escher print: real hyperbolic geometry drawn as true
+A mathematically exact print of infinity in a circle: real hyperbolic geometry drawn as true
 circular arcs, for colouring books, wall art and maths classrooms. Nobody has
 to take on trust that the tiles are congruent. The construction guarantees it
 and the tests check it.
@@ -51,10 +51,11 @@ and the tests check it.
 Non-Euclidean geometry was found in the 1820s and 1830s by Lobachevsky and
 Bolyai. Beltrami (1868) and Poincaré (1882) gave it the disc models drawn
 here, and Klein gave the model with straight chords. In 1958 the geometer
-H. S. M. Coxeter sent Escher a figure of the {6,4} triangle-group
-checkerboard. Escher, who had long wanted to show infinity inside a finite
-frame, made Circle Limit I to IV (1958–1960) from it. Circle Limit III, the
-fish print, is built on the {8,3} tiling.
+H. S. M. Coxeter published a figure of the {6,4} triangle-group
+checkerboard, and a Dutch graphic artist who had long wanted to show
+infinity inside a finite frame made a series of four woodcuts from it
+(1958–1960). The best known, of fish swimming in arcs, is built on the
+{8,3} tiling.
 
 ## This implementation
 
@@ -69,7 +70,7 @@ fish print, is built on the {8,3} tiling.
   (`lines` | `checker` | `palette`; default `palette`, a full-colour print
   grown to the rim); `pattern` (`regular` | `rectified` |
   `truncated`); `model` (`poincare` | `klein` | `half_plane`); `centre`
-  (`auto` | `tile` | `vertex` | `edge`); `palette` (`auto` | `escher` |
+  (`auto` | `tile` | `vertex` | `edge`); `palette` (`auto` | `woodcut` |
   `ocean` | `sunset` | `garden` | `slate`); `rim` (fill the band beyond the
   last tiles); `line` (pt). The dual of {p,q} is {q,p}: swap the numbers.
 - **Generation:** the first tile is the regular p-gon with circumradius

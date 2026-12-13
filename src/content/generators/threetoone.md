@@ -1,6 +1,6 @@
 ---
-title: "Three-Choice Kriss Kross"
-blurb: "Three-Choice Kriss Kross — a kriss-kross where each slot offers three words; pick the one per slot that makes every crossing agree"
+title: "Three-Choice Criss-Cross"
+blurb: "Three-Choice Criss-Cross — a criss-cross where each slot offers three words; pick the one per slot that makes every crossing agree"
 category: word
 version: "1.1.0"
 ---
@@ -38,14 +38,14 @@ keep it approachable for solvers who find a blank crossword daunting.
 
 Crosswords offering a choice of answers have long appeared in puzzle
 magazines, under names such as Three to One and Treble Chance, as a gentler
-cousin of the fill-in (kriss kross) puzzle, where every word of a list must
+cousin of the fill-in (criss-cross) puzzle, where every word of a list must
 be fitted into a grid. Here the list is broken into three-word choices per
 slot, which turns fitting into a chain of eliminations.
 
 ## This implementation
 
 - **Spec knobs:** `difficulty`, `cell` (square size), `line`.
-- **Generation:** a kriss-kross of family-friendly dictionary words is grown
+- **Generation:** a criss-cross of family-friendly dictionary words is grown
   one word at a time, each new word crossing the grid at a matching letter
   (alternating across and down, preferring more crossings, within a size
   limit). Kids grids have 5 slots of 3 to 5 letters from the most common

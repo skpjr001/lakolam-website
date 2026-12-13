@@ -70,7 +70,7 @@ Ayrton Paris. In 1832 the Belgian physicist Joseph Plateau made the
 phenakistiscope, and Simon Stampfer in Vienna built his stroboscopic disc
 independently at the same time. William George Horner described a slotted
 drum, the "daedaleum", in 1834. It was sold as the zoetrope from the 1860s,
-by Milton Bradley in the United States among others. John Barnes Linnett
+in Britain and the United States among other places. John Barnes Linnett
 patented the flip book as the "kineograph" in 1868. Together these toys led
 to the cinema.
 

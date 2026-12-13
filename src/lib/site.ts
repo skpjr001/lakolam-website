@@ -78,7 +78,7 @@ export const CATEGORY_BLURBS: Record<string, string> = {
   design:
     'Kolams, tilings, flow fields and ornament — generative art with mathematical bones.',
   colouring:
-    'Mandalas, zentangles, colour-by-number and mystery mosaics — line art made to be coloured in.',
+    'Mandalas, tangle patterns, colour-by-number and mystery mosaics — line art made to be coloured in.',
   craft:
     'Cross-stitch, knitting and crochet charts, quilt blocks, polyhedron nets, pop-ups and papercraft — patterns and templates to make something.',
   game:

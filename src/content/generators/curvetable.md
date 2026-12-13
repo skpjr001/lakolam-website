@@ -21,7 +21,7 @@ famous animated curve tables.
 
 The same table can hold *rose curves* (petalled flowers r = cos(k·θ) with
 k the column number over the row number), *hypotrochoids* (two arms turning
-opposite ways, the loops of a spirograph inside a ring) or *epitrochoids*
+opposite ways, the loops of a gear spiral inside a ring) or *epitrochoids*
 (two arms turning the same way, loops outside). Or the cells can be laid
 out one per simple ratio, 1:2, 1:3, 2:3 … in increasing order, each
 labelled.

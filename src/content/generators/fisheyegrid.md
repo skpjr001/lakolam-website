@@ -58,13 +58,13 @@ bends the world. In a book, these pages make a perspective sketchbook.
 ## History
 
 Painters had long noticed that wide views bend: Jean Fouquet painted
-curved perspectives in the 15th century, and M. C. Escher built prints
-such as *Up and Down* and *House of Stairs* on curved lines. The method was
+curved perspectives in the 15th century, and later printmakers built
+pictures of towers and stairways on curved lines. The method was
 written down by the artist Albert Flocon and the art historian André Barre
 in *La Perspective curviligne* (1968), whose systems put the vanishing
 points on a circle and draw straight lines as curves through them. The
 American artist Dick Termes, who paints the whole view from a point onto
-spheres ("Termespheres"), taught the six-point method that unrolls the
+spheres, taught the six-point method that unrolls the
 sphere into a rectangle.
 
 ## This implementation

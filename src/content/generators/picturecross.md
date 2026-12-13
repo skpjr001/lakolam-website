@@ -38,7 +38,7 @@ six; without it, seven and up.
 
 The crossword was invented by Arthur Wynne for the *New York World* in 1913,
 and puzzle books for children followed within a decade. The free-form
-"criss-cross" or kriss-kross grid, with no black squares, became the
+"criss-cross" grid, with no black squares, became the
 standard form for children's and teaching puzzles, and replacing the
 written clues with pictures made the crossword usable before children can
 read a clue. Picture crosswords are now a staple of phonics workbooks and

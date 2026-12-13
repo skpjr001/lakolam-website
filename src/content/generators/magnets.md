@@ -32,13 +32,12 @@ line runs out of room.
 A counting puzzle with a pairing twist: the cells are not independent, since
 every magnet brings its opposite pole along. Row and column arithmetic, the
 domino layout and the no-touching rule have to be read together, which makes
-it a good step up from the pure counting of `thermometers` or `battleships`.
+it a good step up from the pure counting of `thermometers` or `bimaru`.
 
 ## History
 
-A classic pencil puzzle, published by Conceptis and others as Magnets and by
-Janko as Magnete; Simon Tatham's portable puzzle collection carries it as
-Magnets.
+A classic pencil puzzle, long published in puzzle magazines and free online
+puzzle collections, in English as Magnets and in German as Magnete.
 
 ## This implementation
 

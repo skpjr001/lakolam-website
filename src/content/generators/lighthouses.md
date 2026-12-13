@@ -32,14 +32,14 @@ at most two ships, and only in the end cells.
 
 ## Purpose
 
-A counting puzzle in the family of Battleships and Tents, with a crossing
+A counting puzzle in the family of Bimaru and Tents, with a crossing
 twist — each clue covers a row and a column at once, so clues interact
 everywhere. It is quick to learn and scales from a few lighthouses to dense
 harbours.
 
 ## History
 
-Lighthouses is a pencil-puzzle genre of the Battleships family, found in
+Lighthouses is a pencil-puzzle genre of the Bimaru family, found in
 puzzle-competition sets and online puzzle collections. It keeps the
 classic no-touching fleet but moves the counts from the edges of the grid
 onto the lighthouses inside it.

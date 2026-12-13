@@ -45,11 +45,10 @@ puzzle books and anyone who enjoys them.
 
 ## History
 
-Wordle, by Josh Wardle, became a worldwide daily habit in early 2022, and
-equation versions followed within weeks; Nerdle, created by Richard
-Mann with his family, is the best known. Its scoring goes back to the
-much older code-breaking games: Bulls and Cows, played with pencil and
-paper for generations, and Mordecai Meirowitz's Mastermind (1970).
+A daily five-letter word-guessing game became a worldwide habit in early
+2022, and equation versions followed within weeks. Their scoring goes back
+to the much older code-breaking games: Bulls and Cows, played with pencil
+and paper for generations, and the coloured-peg board game of 1970.
 
 ## This implementation
 

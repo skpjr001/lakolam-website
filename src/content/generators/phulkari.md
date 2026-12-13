@@ -1,5 +1,5 @@
 ---
-title: "Phulkari Embroidery"
+title: "Phulkari-Style Embroidery"
 blurb: "Phulkari-style embroidery in the manner of Punjab: geometric darning-stitch motifs in silk floss on khaddar, each facet stitched its own way to catch the light"
 category: design
 version: "1.0.0"
@@ -10,19 +10,18 @@ light catches it.
 
 ## What it is
 
-A design in the manner of *phulkari*, "flower work", the embroidery of
-Punjab. It is worked on *khaddar*, a coarse handwoven cotton, usually dyed
-red or a deep reddish brown. It is stitched from the back in soft untwisted
-silk floss called *pat*, in golden yellow, orange, white and crimson. The
-stitch is a long darning stitch that runs along the weave, counted thread
-by thread. Each part of a motif is stitched in its own direction. Some
-stitches run across, some up and down, some on the slant. Because floss
-shines, each facet catches the light differently, and the motif seems to
-glow and shift as you move. This page draws such a cloth stitch by stitch.
-It offers three layouts. A *bagh* ("garden") covers the whole field with
-diamonds, hexagonal flowers or zigzags. A scattered phulkari sets motifs on
-bare cloth. A chope-style page has wide geometric borders round a large
-medallion. Every motif is geometric.
+A design in the manner of *phulkari*, "flower work", the embroidery of Punjab.
+It is worked on *khaddar*, a coarse handwoven cotton, usually dyed red or a
+deep reddish brown. It is stitched from the back in soft untwisted silk floss
+called *pat*, in golden yellow, orange, white and crimson. The stitch is a
+long darning stitch that runs along the weave, counted thread by thread. Each
+part of a motif is stitched in its own direction. Some stitches run across,
+some up and down, some on the slant. Because floss shines, each facet catches
+the light differently, and the motif seems to glow and shift as you move. This
+page draws a cloth inspired by it, stitch by stitch. It offers three layouts.
+A *bagh* ("garden") covers the whole field with diamonds, hexagonal flowers or
+zigzags. A scattered phulkari sets motifs on bare cloth. A chope-style page
+has wide geometric borders round a large medallion. Every motif is geometric.
 
 ## How to use it
 

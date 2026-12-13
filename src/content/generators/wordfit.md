@@ -33,8 +33,8 @@ most-constrained-slot-first over a length-bucketed bank.
 
 ## History
 
-"Kriss Kross" fill-in puzzles have run in Dell and Penny Press magazines
-since the mid-20th century, a genre refined for decades before ever getting a
+Criss-cross fill-in puzzles have run in puzzle magazines since the
+mid-20th century, a genre refined for decades before ever getting a
 canonical inventor — none is recorded.
 
 ## This implementation

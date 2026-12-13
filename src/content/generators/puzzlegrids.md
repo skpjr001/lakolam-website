@@ -62,19 +62,18 @@ pages of blank grids at the back give readers room to set their own.
 
 ## History
 
-The crossword began with Arthur Wynne's "word-cross" in the New York World in
-1913, and the first crossword book was published by Simon & Schuster in
-1924; American daily puzzles settled on a 15×15 grid with 180-degree
-rotational symmetry, and weekend puzzles on 21×21 or larger. Sudoku was
-first published in 1979 by Dell Magazines as "Number Place", probably
-designed by Howard Garns, who added the nine 3×3 boxes to the older Latin
-square; the Japanese publisher Nikoli named it Sudoku in the 1980s, and it
-reached British newspapers through The Times in November 2004. Nonograms were
-devised independently in 1987 by Non Ishida and Tetsuya Nishio in Japan; The
-Sunday Telegraph began printing them weekly in 1990 and renamed them
-"griddlers" after a readers' competition in 1998. Kakuro appeared in Dell
-magazines as "Cross Sums" in the 1960s before becoming one of Japan's most
-popular pencil puzzles.
+The crossword began with Arthur Wynne's "word-cross" in a New York newspaper
+in 1913, and the first crossword book was published in 1924; American daily
+puzzles settled on a 15×15 grid with 180-degree rotational symmetry, and
+weekend puzzles on 21×21 or larger. Sudoku was first published in 1979 by an
+American puzzle magazine as "Number Place", probably designed by Howard Garns,
+who added the nine 3×3 boxes to the older Latin square; the Japanese publisher
+Nikoli named it Sudoku in the 1980s, and it reached British newspapers in
+November 2004. Nonograms were devised independently in 1987 by Non Ishida and
+Tetsuya Nishio in Japan; a British Sunday newspaper began printing them weekly
+in 1990 and renamed them "griddlers" after a readers' competition in 1998.
+Kakuro appeared in American puzzle magazines as "Cross Sums" in the 1960s
+before becoming one of Japan's most popular pencil puzzles.
 
 ## This implementation
 

@@ -45,8 +45,8 @@ Sliding-block puzzles go back to the late 19th century; the tray with a big
 square block is known in many countries, as Klotski in Poland and Huarong
 Dao (after a story from the Three Kingdoms) in China, and was popular
 across Europe and Asia in the 20th century. The car-park version was
-devised by Nob Yoshigahara in the 1970s and sold widely from 1996 under the
-trademark Rush Hour; unblock games for phones followed.
+devised by Nob Yoshigahara in the 1970s and sold widely as a boxed puzzle
+from 1996; unblock games for phones followed.
 
 ## This implementation
 

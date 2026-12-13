@@ -35,8 +35,8 @@ suit children; six pieces on a crowded board make a real puzzle for adults.
 
 ## History
 
-Block-placing games descend from Tetris (1984), whose falling pieces clear
-completed rows. Later games dropped the falling and the time pressure: the
+Block-placing games descend from the falling-block video games of the
+mid-1980s, whose falling pieces clear completed rows. Later games dropped the falling and the time pressure: the
 player drags given pieces onto an 8×8 or 10×10 board, and full rows and
 columns clear. Endless versions are games of chance; the puzzle versions
 give a fixed board and pieces with a target, as here: clear it all.

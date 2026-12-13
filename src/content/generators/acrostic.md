@@ -23,17 +23,17 @@ and can be used to confirm the rest.
 ## Purpose
 
 The acrostic tradition — clued answers whose initials spell a message — dates
-to Elizabeth Kingsley's 1934 *Saturday Review* puzzles and the New York
-Times's long-running series. This is its purest mechanical form, and it lets
+to Elizabeth Kingsley's puzzles of 1934 and the long-running newspaper series
+that followed them. This is its purest mechanical form, and it lets
 the workspace ship an acrostic with an *honest* guarantee: rather than lean on
 clue definitions it cannot verify, it stands on the same proven
 anagram-uniqueness that `lako-jumble` established.
 
 ## History
 
-Modern acrostics were invented by Elizabeth Kingsley in 1934; the NYT ran her
-double-crostics from 1943 and has published acrostics ever since, alongside
-its famous crossword.
+Modern acrostics were invented by Elizabeth Kingsley in 1934. From the 1940s
+newspapers ran her double acrostics weekly, and acrostic puzzles have appeared
+beside the crossword ever since.
 
 ## This implementation
 

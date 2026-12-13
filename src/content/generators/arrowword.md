@@ -31,8 +31,7 @@ is — and it is the catalogue's only in-grid-clue crossword.
 ## History
 
 The arrowword (Swedish crossword) spread from Scandinavia across Europe through
-the 20th century and now fills dedicated magazines — Take a Break's Arrowwords,
-Puzzler Arrowords, Lovatts — in dozens of languages.
+the 20th century and now fills dedicated magazines in dozens of languages.
 
 ## This implementation
 

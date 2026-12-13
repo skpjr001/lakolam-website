@@ -45,9 +45,9 @@ backwards from the goal ("to reach END I need a plank of length 2 here…").
 
 Plank puzzles were made into a family of logic mazes by Andrea Gilbert,
 whose clickmazes site presents dozens of "river crossing" plank puzzles
-built from the same rules. ThinkFun published the idea as the single-player
-game *River Crossing* (2002), with 40 challenge cards of growing difficulty,
-and it is still sold today.
+built from the same rules. The idea was also sold as a single-player boxed
+game (2002), with 40 challenge cards of growing difficulty, and such games
+are still sold today.
 
 ## This implementation
 

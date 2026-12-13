@@ -1,11 +1,11 @@
 ---
 title: "Spiral and Droste Tilings"
-blurb: "Periodic tilings bent by conformal maps: logarithmic and double spirals, Escher's Droste twist, circle inversion and the Joukowski aerofoil"
+blurb: "Periodic tilings bent by conformal maps: logarithmic and double spirals, the twisted Droste spiral, circle inversion and the Joukowski aerofoil"
 category: design
 version: "1.0.0"
 ---
 A plain tiling of squares, hexagons or Truchet curves, bent by the maths of
-complex numbers into whirlpools, twin spirals, Escher's endlessly nested
+complex numbers into whirlpools, twin spirals, an endlessly nested
 picture-in-a-picture, a circle turned inside out, or an aerofoil in a
 stream.
 
@@ -21,8 +21,7 @@ true. Five maps are offered:
 - **Spiral** — tiles wind into a single point, shrinking forever.
 - **Double spiral** — tiles stream out of one point and wind into another.
 - **Droste** — a framed picture contains itself, smaller, again and again;
-  twisted, the frames become one continuous spiral, as in M. C. Escher's
-  *Print Gallery*.
+  twisted, the frames become one continuous spiral.
 - **Inversion** — the tiling turned inside out in a circle: the distant
   tiles crowd into the centre and the near ones balloon outwards.
 - **Joukowski** — the map aircraft designers used to turn a circle into a
@@ -56,10 +55,10 @@ theory by Euler, Gauss and Riemann. Logarithmic spirals as the image of a
 lattice under the exponential map underlie D'Arcy Thompson's *On Growth and
 Form* (1917). Nikolai Joukowski introduced his aerofoil map in 1910. The
 Droste effect is named after the Dutch cocoa tin of 1904 that showed a nurse
-holding the tin; M. C. Escher drew *Print Gallery* (1956), and Bart de Smit
-and Hendrik Lenstra worked out its mathematics — the map `exp(α·log z)`
-with `α = 2πi/(log S + 2πi)` — in "The Mathematical Structure of Escher's
-Print Gallery" (*Notices of the AMS*, 2003). Truchet's tiles go back to
+holding the tin. A twisted, spiralling version of the effect appeared in a
+lithograph of 1956, and Bart de Smit and Hendrik Lenstra worked out its
+mathematics — the map `exp(α·log z)` with `α = 2πi/(log S + 2πi)` — in
+*Notices of the AMS* (2003). Truchet's tiles go back to
 Sébastien Truchet (1704), the quarter-circle form to Cyril Stanley Smith
 (1987). Circle inversion is classical (Apollonius; Steiner and Plücker in
 the nineteenth century).

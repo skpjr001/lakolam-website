@@ -38,7 +38,7 @@ code is the inequality propagator — about seventy lines of bounds reasoning.
 ## History
 
 Published by Tamaki Seto in Japan (2001) and popularised internationally by
-*The Guardian* from 2006 under the name Futoshiki ("not equal"); also sold as
+British newspapers from 2006 under the name Futoshiki ("not equal"); also sold as
 Hutosiki and Unequal.
 
 ## This implementation

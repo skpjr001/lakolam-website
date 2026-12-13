@@ -72,7 +72,7 @@ kind famous with chalk drawings that seem to open holes in the street.
   cylinder (bearing and height), then reflect the eye's ray there off the
   cylinder's surface down to the page. The band the picture occupies is
   shrunk until the warped picture and the mirror's circle fit the page, and
-  the picture is letterboxed to keep its proportions as seen. Outlines are
+  the picture is foursides to keep its proportions as seen. Outlines are
   subdivided finely before mapping so curves stay smooth. Oblique pages
   project the solid's corners from the eye onto the page, drop the faces
   turned away from the eye, turn the solid a seeded 20–40 degrees so two

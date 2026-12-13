@@ -26,11 +26,11 @@ a what-if: shade a square and see whether a region runs out of room.
 
 ## Purpose
 
-A Nikoli genre with a dedicated following (puzzle-norinori.com and many apps)
+A Nikoli genre with a dedicated following (dedicated websites and many apps)
 and a pure local-constraint shading puzzle: no numbers at all, only regions.
 It adds the catalogue's first "shade in pairs" mechanic alongside the
 connectivity shaders (`nurikabe`, `heyawake`) and the count shaders
-(`fillapix`, `tapa`).
+(`mosaic`, `tapa`).
 
 ## History
 

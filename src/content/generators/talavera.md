@@ -1,16 +1,16 @@
 ---
-title: "Talavera Tiles"
+title: "Talavera-Style Tiles"
 blurb: "Talavera-style tile panels in the manner of Puebla: D4-symmetric painted tiles whose corners join into rosettes"
 category: design
 version: "1.0.0"
 ---
-Panels of hand-painted tiles in the manner of Talavera poblana: cobalt,
-yellow, orange and green flowers on milky glaze, joining from tile to tile.
+Panels of painted-look tiles inspired by Talavera poblana: cobalt, yellow,
+orange and green flowers on milky glaze, joining from tile to tile.
 
 ## What it is
 
-A wall panel of square glazed tiles in the style made in Puebla and
-Tlaxcala, Mexico. Every tile carries the same painted design: a central
+A drawn wall panel of square glazed tiles inspired by the style made in
+Puebla and Tlaxcala, Mexico. Every tile carries the same painted design: a central
 flower, buds on the diagonals and motifs on the edges and corners that are
 only half or a quarter of a figure. Laid side by side, the corner quarters
 close into rosettes or fans where four tiles meet and the edge halves into
@@ -19,7 +19,8 @@ painting is thick and bright — deep cobalt that stands slightly raised,
 with yellow, orange-red and green inside dark drawn lines — and each tile
 is painted again by hand, so no two are quite identical. A border of
 half-tiles with matching corner tiles frames the panel. The designs are
-invented from the tradition's rules; none copies a real tile.
+invented from the tradition's rules; none copies a real tile, and the
+page is a tribute to the craft, not a piece of it.
 
 ## How to use it
 
@@ -34,8 +35,8 @@ makes the best rosettes where the corners meet.
 ## Purpose
 
 To show how a single symmetric tile becomes a continuous wall pattern,
-and to give a lively, accurate-feeling Talavera look with designs that are
-new each time.
+and to give a lively look inspired by Talavera, with designs that are new
+each time.
 
 ## History
 
@@ -49,7 +50,7 @@ Casa de los Azulejos in Mexico City. The palette of cobalt blue, yellow,
 orange-red, green and black on a milky white glaze, and the raised,
 slightly thick blue, are characteristic. Authentic Talavera poblana is
 protected by a Mexican denomination of origin (since the 1990s) for workshops in
-Puebla and Tlaxcala. In 2019 UNESCO inscribed the "Artisanal talavera of
+Puebla and Tlaxcala; these pages are only inspired by it. In 2019 UNESCO inscribed the "Artisanal talavera of
 Puebla and Tlaxcala (Mexico) and ceramics of Talavera de la Reina and El
 Puente del Arzobispo (Spain) making process" on the Representative List of
 the Intangible Cultural Heritage of Humanity, a joint nomination by Mexico

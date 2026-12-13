@@ -10,8 +10,8 @@ left or right, never diagonally.
 ## What it is
 
 A single snaking path visiting every cell, with a handful of numbers printed
-to anchor it. Also published as Numbrix (Marilyn vos Savant's version, from
-*Parade* magazine in 2008) and as Hidato's orthogonal cousin.
+to anchor it. Puzzles of this kind were popularised by a weekly magazine
+column from 2008; it is the orthogonal cousin of Number Trail.
 
 ## How to play
 

@@ -47,8 +47,8 @@ overlap.
 
 ## History
 
-Minesweeper became famous as a bundled computer game in the early 1990s,
-but on its square grid a player is sometimes forced to guess. Hexagonal
+Mine-finding games became famous as bundled computer games in the early
+1990s, but on their square grid a player is sometimes forced to guess. Hexagonal
 versions and "no guessing" logic editions followed; in the 2010s, hexagonal
 mine puzzles with line clues and together/apart marks became a popular
 genre of their own on computers and phones. This page is our own generic

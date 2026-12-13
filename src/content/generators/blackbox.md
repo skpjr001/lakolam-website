@@ -49,11 +49,9 @@ enough to print on one line under the box.
 ## History
 
 Black Box was invented by Eric Solomon. It was published as a board game in
-the late 1970s by Waddingtons in Britain and Parker Brothers in the United
-States. Players took turns firing rays at the box an opponent had filled.
-The solitaire version shows every ray's result at once. It lives on in Simon
-Tatham's puzzle collection, in GNU Emacs (`M-x blackbox`), and in Andrea
-Gilbert's clickmazes.
+the late 1970s in Britain and the United States. Players took turns firing rays at the box an opponent had filled.
+The solitaire version shows every ray's result at once. It lives on in
+several free computer puzzle collections.
 
 ## This implementation
 

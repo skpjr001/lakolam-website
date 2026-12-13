@@ -32,9 +32,8 @@ its water stands — and makes the uniqueness proof almost free.
 
 ## History
 
-Aquarium spread through Conceptis-style puzzle apps and the daily-puzzle
-sites (puzzle-aquarium.com and others) in the 2010s, a modern addition to the
-Japanese-style logic canon.
+Aquarium spread through puzzle apps and daily-puzzle websites in the 2010s,
+a modern addition to the Japanese-style logic canon.
 
 ## This implementation
 

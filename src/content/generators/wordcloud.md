@@ -33,11 +33,11 @@ picture of a list's proportions: what is big is what matters most.
 ## History
 
 Weighted lists of words ("tag clouds") spread on the web in the early 2000s;
-Jonathan Feinberg's Wordle (2008) made the packed, mixed-orientation word
-cloud popular, placing words largest first along a spiral until each found a
+a web tool of 2008 made the packed, mixed-orientation word cloud
+popular, placing words largest first along a spiral until each found a
 free spot. Jason Davies's d3-cloud (2012) described the sprite-and-bitmask
 version of the same search used here. Shaped clouds — words filling a heart
-or a silhouette — followed in tools such as Tagxedo (2010).
+or a silhouette — followed in online tools around 2010.
 
 ## This implementation
 

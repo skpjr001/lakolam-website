@@ -1,6 +1,6 @@
 ---
-title: "Kuba Raffia Cloth"
-blurb: "A raffia cloth in the manner of Kuba embroidery: line bands and cut-pile tufts in repeats that deliberately break off at seams"
+title: "Kuba-Style Raffia Cloth"
+blurb: "A Kuba-style raffia cloth: line bands and cut-pile tufts in repeats that deliberately break off at seams"
 category: design
 version: "1.0.0"
 ---
@@ -29,7 +29,8 @@ for you to fill.
 ## Purpose
 
 A page about rules and the pleasure of breaking them: a lesson in repeat
-patterns, symmetry groups and deliberate interruption.
+patterns, symmetry groups and deliberate interruption. It is a drawing
+inspired by Kuba cloth, not an authentic Kuba textile.
 
 ## History
 

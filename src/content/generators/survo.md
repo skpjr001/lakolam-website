@@ -35,7 +35,7 @@ work or break a total.
 
 A pure arithmetic logic puzzle: no grid geometry to learn, only addition and
 a single "each number once" rule, yet the larger grids reward real
-combination reasoning. It sits beside `kakuro` and `sujiko` in the catalogue
+combination reasoning. It sits beside `kakuro` and `circlesums` in the catalogue
 but works with a much wider range of numbers, which changes the feel from
 recalling digit combinations to estimating sizes.
 

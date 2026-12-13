@@ -1,10 +1,10 @@
 ---
 title: "Isohedral Tilings"
-blurb: "Escher-style interlocking tilings by Kaplan's isohedral types, properly coloured"
+blurb: "Interlocking picture tilings by Kaplan's isohedral types, properly coloured"
 category: design
-version: "1.1.0"
+version: "1.2.0"
 ---
-Escher-style interlocking tiles in twenty-six tiling types — every
+Interlocking picture tiles in twenty-six tiling types — every
 tile the same shape, every edge fitting its neighbour exactly.
 
 ## What it is
@@ -26,7 +26,7 @@ or three).
 Frame it as it is, or print it in line art and colour it. With the line-art
 page, pick two or three colours and give each tile a colour different from
 every tile it touches; the pattern always allows it, and the result is the
-flicker of figure and ground that makes Escher's prints famous. Try turning
+flicker of figure and ground that makes interlocking-tile prints famous. Try turning
 single tiles into creatures: an eye and a mouth in the same spot on every
 tile brings the whole page to life. Use a heavy felt pen to trace one tile
 first, and the shape will jump out of the pattern.
@@ -37,13 +37,13 @@ The typed, general companion to the simple square-grid construction in the
 tessellation pages. Where that one slides a single tile along two directions,
 these pages cover tiles that rotate by thirds, quarters and sixths, flip
 across glide lines and pair up by half turns, on hexagonal, pentagonal,
-square and triangular corner layouts — the full vocabulary Escher worked in.
+square and triangular corner layouts — the full vocabulary of interlocking
+tile art.
 
 ## History
 
-M. C. Escher filled notebooks from 1937 with a private theory of how shapes
-can tile, drawn out of his visits to the Alhambra and George Pólya's 1924
-paper on the wallpaper groups. Heinrich Heesch classified the asymmetric
+Artists have long drawn interlocking figures, inspired by the tiled walls of
+the Alhambra and by George Pólya's 1924 paper on the wallpaper groups. Heinrich Heesch classified the asymmetric
 tiles by how their edges meet (1932, with Kienzle 1963), and Branko Grünbaum
 and G. C. Shephard enumerated all 93 isohedral types, numbered IH1 to IH93,
 in *Tilings and Patterns* (1987). Craig S. Kaplan turned the classification
@@ -58,7 +58,7 @@ type by its tiling vertices and the shape class (J, U, S, I) of each edge.
   meta), `family` (any / hexagon / pentagon / quad /
   triangle, for seeded picks), `tiles_across`, `wiggle` (edge bend as a
   fraction of edge length), `harmonics`, `irregularity` (how far tile
-  corners move from the type's defaults), `angle`, `palette` (escher,
+  corners move from the type's defaults), `angle`, `palette` (woodcut,
   ocean, citrus, pastel, jewel, mono, line_art), `stroke`, `kids`.
 - **Types:** IH1, 2, 3, 4, 5, 6, 7, 8, 9, 12, 13 (hexagonal corners),
   IH21, 23, 28 (pentagonal), IH33, 41, 43, 46, 53, 55, 57 (quadrilateral),

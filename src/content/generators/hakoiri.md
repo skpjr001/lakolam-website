@@ -35,14 +35,14 @@ A Nikoli logic puzzle that uses pictures instead of digits, so it suits
 younger solvers and anyone put off by numbers, while the joined-up rule
 gives older solvers a real global deduction to make. It brings a placement
 genre with three kinds of piece to the catalogue, between the one-kind
-placements of Star Battle and Queens and the full digit grids of Sudoku.
+placements of Star Battle and Crowns and the full digit grids of Sudoku.
 
 ## History
 
 Hakoiri-masashi ("boxed-in" plus a pun on a Japanese idiom about a sheltered
 daughter) appeared in Nikoli's *Puzzle Communication Nikoli* in the 2000s
-and is played online through the puzz.link family of editors. The rules here
-follow the standard statement (as given on Otto Janko's puzzle site): one of
+and is played online in free puzzle editors. The rules here follow the
+standard statement: one of
 each symbol per region, like symbols never adjacent orthogonally or
 diagonally, and all symbols one orthogonally connected area.
 

@@ -32,18 +32,17 @@ between rows and columns until the picture is complete.
 
 ## Purpose
 
-The colour line of picture logic (Conceptis Pic-a-Pix Color, CrossMe Color,
-the colour section of Griddlers) beside the catalogue's black-and-white
-`nonogram`. Colour changes the reasoning: two runs may touch when their
+The colour line of picture logic, as found in puzzle magazines, apps and
+online archives, beside the catalogue's black-and-white `nonogram`. Colour changes the reasoning: two runs may touch when their
 colours differ, so a line can hold more runs than it could in black and
 white. It is a friendly, rewarding page for kids and casual solvers.
 
 ## History
 
 Nonograms were invented in Japan in 1987, independently by Non Ishida and
-Tetsuya Nishio, and spread in the 1990s as Griddlers, Paint by Numbers and
-Hanjie. Colour versions followed soon after. Conceptis published coloured
-Pic-a-Pix puzzles, and Griddlers.net keeps a large colour archive. Today
+Tetsuya Nishio, and spread through newspapers and puzzle magazines in the
+1990s under several names. Colour versions followed soon after, in print and
+later in large online archives. Today
 colour picture logic is one of the most popular puzzle categories in the app
 stores.
 

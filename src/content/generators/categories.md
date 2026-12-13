@@ -11,7 +11,7 @@ Think of an animal starting with B, a country starting with M — one answer for
 A party and classroom word game on one sheet. Categories run down the
 side and letters across the top; in each box, write something from that
 category that begins with that letter. A card layout gives each letter a
-round of its own, like the commercial game Scattergories. There are no
+round of its own, like the boxed versions of the game. There are no
 single right answers — the fun is in thinking of one, and of one nobody
 else thought of.
 
@@ -36,8 +36,8 @@ early-finisher, warm-up and family-game activity.
 The pencil-and-paper game is old and goes by many names — "Categories",
 "Guggenheim", "Stop the Bus" in Britain, "Stadt, Land, Fluss" in
 Germany, "Tutti Frutti" in Spanish-speaking countries and "Petit Bac" in
-France. Milton Bradley published it as the boxed game Scattergories in
-1988, with a lettered die and category cards.
+France. Boxed editions with a lettered die and category cards appeared in
+the late 1980s.
 
 ## This implementation
 

@@ -40,7 +40,7 @@ grids suitable for children while large open grids take real bookkeeping.
 ## History
 
 Keisuke is a modern Japanese-named number fill-in in the kakuro family, found
-in puzzle magazines and apps. It descends from the fill-in (or "Kriss Kross")
+in puzzle magazines and apps. It descends from the fill-in (or criss-cross)
 puzzle, where a list of words is fitted into a blank crossword grid, a
 long-standing magazine staple; Keisuke keeps the grid and trades the words
 for numbers.

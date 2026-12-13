@@ -35,7 +35,7 @@ snake. Grey dots, when shown, are cells you know are on the snake.
 
 ## Purpose
 
-A path-drawing puzzle with the counting of Battleships or Tents and the
+A path-drawing puzzle with the counting of Bimaru or Tents and the
 spatial feel of a maze: a good bridge between number puzzles and loop
 puzzles, and quick to explain.
 

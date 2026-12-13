@@ -50,10 +50,10 @@ is rejected outright, because no human solves one that way.
 ## History
 
 Invented independently in the late 1980s by **Non Ishida** (a Tokyo graphics
-editor, via a skyscraper-lights design competition) and puzzle author **Tetsuya
-Nishio**. Serialised in Japanese magazines from 1988, brought to The Sunday
-Telegraph in 1990 under the name *nonogram* (after Ishida). Also known as
-picross, griddlers, hanjie, and paint-by-numbers.
+editor, via a skyscraper-lights design competition) and puzzle author
+**Tetsuya Nishio**. Serialised in Japanese magazines from 1988, brought to a
+British Sunday newspaper in 1990 under the name *nonogram* (after Ishida).
+Also known as griddlers, hanjie, and paint-by-numbers.
 
 ## This implementation
 

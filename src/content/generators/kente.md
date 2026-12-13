@@ -1,6 +1,6 @@
 ---
-title: "Kente Strip Cloth"
-blurb: "A strip cloth in the manner of kente: narrow strips sewn edge to edge, warp stripes and weft blocks in a phase-offset checkerboard"
+title: "Kente-Style Strip Cloth"
+blurb: "A kente-style strip cloth: narrow strips sewn edge to edge, warp stripes and weft blocks in a phase-offset checkerboard"
 category: design
 version: "1.0.0"
 ---
@@ -29,7 +29,8 @@ colours — kente is read in the contrast between the stripes and the blocks.
 ## Purpose
 
 A joyful, ordered page that shows how a woven cloth is built: one narrow loom,
-one repeat, and the art of sewing the strips together.
+one repeat, and the art of sewing the strips together. It is a drawing
+inspired by kente, not a woven kente cloth or a copy of any weaver's design.
 
 ## History
 

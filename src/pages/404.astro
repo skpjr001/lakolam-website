@@ -23,7 +23,7 @@ const LANE_NAMES: Record<string, string> = {
 
 // A few number puzzles, for visitors who followed a stale link to one.
 // Only ids still in the collection are shown, so a withdrawn one drops out.
-const PICKS = ['kakuro', 'kenken', 'crossmath', 'numberpyramid', 'mathsquare', 'sumsearch'];
+const PICKS = ['kakuro', 'cagesums', 'crossmath', 'numberpyramid', 'mathsquare', 'sumsearch'];
 const all = await getCollection('generators');
 const byId = new Map(all.map((g) => [g.id, g]));
 const picks = PICKS.map((id) => byId.get(id)).filter((g) => g !== undefined);

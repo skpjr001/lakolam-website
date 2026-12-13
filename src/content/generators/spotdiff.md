@@ -2,7 +2,7 @@
 title: "Spot the Difference"
 blurb: "Spot the difference — any generator's page twice, the second altered in several places"
 category: puzzle
-version: "1.0.0"
+version: "1.1.0"
 ---
 The same picture twice — but the second one has been changed in a handful of
 places. Find them all.
@@ -31,13 +31,13 @@ picture, so the format inherits the whole design lane.
 ## History
 
 "Spot the difference" pictures have run in newspapers and children's
-magazines since the late 19th century; syndicated features such as *Hocus
-Focus* keep the form in daily papers.
+magazines since the late 19th century, and syndicated features keep the
+form in daily papers.
 
 ## This implementation
 
 - **Spec knobs:** `source` (any generator id; empty picks one of ten that make
-  good pictures — mandala, stained glass, zentangle, tessellation, voronoi,
+  good pictures — mandala, stained glass, tanglesampler, tessellation, voronoi,
   truchet, celtic, apollonian, phyllotaxis, border), `differences` (0 picks
   from the difficulty), `difficulty` (more and smaller changes as it rises),
   `side_by_side`.

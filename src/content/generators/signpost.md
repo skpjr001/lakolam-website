@@ -31,7 +31,7 @@ a chain may never loop back on itself.
 
 ## Purpose
 
-A path puzzle unlike `hidato` or `numbricks`: the steps are not between
+A path puzzle unlike `numbertrail` or `numbricks`: the steps are not between
 neighbours but along lines of sight, so the whole board is in play at every
 move. Arrows make it friendly to start — every square tells you where to look
 — while the long jumps keep large boards tough. It prints cleanly and suits

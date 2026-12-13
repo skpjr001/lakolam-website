@@ -1,10 +1,10 @@
 ---
-title: "Wall Drawing"
-blurb: "Instruction-based line drawings in the spirit of Sol LeWitt: the seed writes the instruction, the page executes it and prints it as the caption"
+title: "Instruction Drawing"
+blurb: "Instruction Drawing — conceptual line drawings from a written instruction: the seed writes the instruction, the page executes it and prints it as the caption"
 category: design
-version: "1.0.1"
+version: "1.1.0"
 ---
-A written instruction and the drawing that carries it out: conceptual line art in the spirit of Sol LeWitt.
+A written instruction and the drawing that carries it out: conceptual line art in the tradition of instruction-based drawing.
 
 ## What it is
 
@@ -41,25 +41,21 @@ drawing it themselves.
 
 ## History
 
-Sol LeWitt (1928-2007) helped found conceptual art. In "Paragraphs on
-Conceptual Art" (Artforum, June 1967) he wrote that "the idea becomes a
-machine that makes the art". In 1968 he made his first wall drawing
-directly on the wall of the Paula Cooper Gallery in New York. After that
-he mostly wrote the instructions and other people, assistants and
-draughtsmen, drew them on the walls of each venue, so the same work could
-be drawn again in a new place. His early wall drawings used four basic
-kinds of straight line: vertical, horizontal, 45° diagonal right and 45°
-diagonal left. They were laid over each other in a grid of squares, as in
-Wall Drawing 11 (1969), and he also drew them in four colours of pencil.
-In the early 1970s his vocabulary grew to arcs from corners and sides,
-"not-straight" lines, broken lines and lines that do not touch. Wall
-Drawing 122 (1972) draws all combinations of two lines crossing, chosen
-from arcs from corners and sides and from straight, not-straight and broken
-lines. Later he moved to ink washes and bright flat acrylic bands. By the
-time he died there were more than a thousand wall drawings, and many are
-on long-term view at MASS MoCA. These pages are original instructions
-written from the same kind of grammar, made in the spirit of his work.
-They do not reproduce or stand in for any of his wall drawings.
+Conceptual art took shape in New York in the late 1960s around the idea
+that the concept is the work and its making is a matter of carrying it
+out. From 1968 artists began writing instructions for drawings made
+directly on gallery walls. Often the artist only wrote the instruction and
+other people, assistants and draughtsmen, drew it on the walls of each
+venue, so the same work could be drawn again in a new place. The early
+instruction drawings used four basic kinds of straight line: vertical,
+horizontal, 45° diagonal right and 45° diagonal left. They were laid over
+each other in a grid of squares, sometimes in four colours of pencil. In
+the early 1970s the vocabulary grew to arcs from corners and sides,
+"not-straight" lines, broken lines and lines that do not touch, and some
+works drew all combinations of two kinds of line crossing. Later came ink
+washes and bright flat acrylic bands. These pages are original
+instructions written from the same kind of grammar. They do not reproduce
+or stand in for any existing artwork.
 
 ## This implementation
 

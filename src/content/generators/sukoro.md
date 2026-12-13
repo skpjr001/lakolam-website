@@ -33,7 +33,7 @@ between two parts must be filled.
 
 A small, quick number-placement puzzle whose rule is self-referential: the
 digits describe the shape they make. It complements the shading genres
-(`nurikabe`, `norinori`) and the counting genres (`fillapix`, `minesweeper`)
+(`nurikabe`, `norinori`) and the counting genres (`mosaic`, `minefield`)
 with something in between, and the Kids and Easy sizes make a gentle
 introduction to connectivity reasoning.
 

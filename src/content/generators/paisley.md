@@ -1,6 +1,6 @@
 ---
-title: "Paisley"
-blurb: "Paisley art: curled boteh teardrops filled with nested henna ornament bands, as one motif, a pair or a half-drop repeat"
+title: "Paisley-Style Art"
+blurb: "Paisley-style art: curled boteh teardrops filled with nested henna ornament bands, as one motif, a pair or a half-drop repeat"
 category: design
 version: "1.0.1"
 ---
@@ -10,10 +10,10 @@ botehs.
 
 ## What it is
 
-A paisley design built round the boteh (also called buta): a teardrop with
-a round body and a tip that curls over to one side. Inside its outline sit
-smaller copies of the same shape, one within another, and every ring
-between two of them carries its own ornament:
+A design inspired by paisley, built round the boteh (also called buta): a
+teardrop with a round body and a tip that curls over to one side. Inside its
+outline sit smaller copies of the same shape, one within another, and every
+ring between two of them carries its own ornament:
 
 - **scallops** standing on the inner line, a dot in each;
 - a row of **dots**, ringed where there is room;
@@ -86,8 +86,7 @@ scallops, leaves and vines, chevrons, nets (jaal, a lattice from Mughal
 and Rajput screens), flowers and lotuses.
 
 Sources: "Paisley (design)", Wikipedia; Met Museum collection notes on
-Kashmir shawls; Glasgow Guardian, "Unravelling the real history of the
-paisley pattern" (2024).
+Kashmir shawls.
 
 ## This implementation
 

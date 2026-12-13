@@ -39,7 +39,7 @@ columns.
 
 A Latin-square puzzle whose clues are relations between cells rather than
 cage totals or inequalities. It sits between `futoshiki` (pairwise signs) and
-`kenken` (cage arithmetic) in the catalogue, and the "both diagonals" twist
+`cagesums` (cage arithmetic) in the catalogue, and the "both diagonals" twist
 gives it a texture of its own: every clue is two constraints that must agree.
 
 ## History

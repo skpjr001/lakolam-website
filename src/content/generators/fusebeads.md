@@ -41,8 +41,7 @@ everything fits the pegboard, and the box panels fit together exactly.
 ## History
 
 Fusible plastic beads appeared in Sweden in the 1960s as a therapy and
-school craft (Hama, 1961) and in the United States in the 1970s (Perler,
-from 1984 under that name). The square 29 × 29 and hexagon pegboards
+school craft and reached the United States in the 1970s. The square 29 × 29 and hexagon pegboards
 became the standard shapes, and pattern books, websites and pixel-art
 communities followed, along with 3D builds from panels.
 

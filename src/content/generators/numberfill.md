@@ -13,7 +13,7 @@ A crossword-shaped grid with no clues, and a list of numbers grouped by how
 many digits they have. Every number goes into the grid exactly once, reading
 left to right or top to bottom, and where two numbers cross they share a
 digit. A shaded starter digit or two may be printed in the grid. There is
-exactly one way to fit the whole list. Also known as number kriss-kross or
+exactly one way to fit the whole list. Also known as number criss-cross or
 figure fit, it is a staple of large-print puzzle books, and the page is large
 print unless asked otherwise.
 
@@ -39,10 +39,10 @@ is easy to read and tick off.
 
 ## History
 
-Fill-ins with words ("kriss-kross") ran in Dell and Penny Press magazines
+Fill-ins with words ("criss-cross") ran in puzzle magazines
 from the mid-20th century; the number version followed as the digit
 equivalent and became a regular in variety and large-print puzzle books,
-under names such as number fill-in, figure fit and number kriss-kross. No
+under names such as number fill-in, figure fit and number criss-cross. No
 inventor is recorded.
 
 ## This implementation

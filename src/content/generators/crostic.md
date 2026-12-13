@@ -36,10 +36,9 @@ classic.
 
 ## History
 
-Elizabeth Kingsley invented the double-crostic for the Saturday Review in
-1934. The New York Times has run one since 1943, long set by Thomas
-Middleton and later by Emily Cox and Henry Rathvon, and the Wall Street
-Journal, Simon & Schuster's Super Crostics and large-print acrostic books
+Elizabeth Kingsley invented the double-crostic for an American weekly
+magazine in 1934. Major newspapers have run one regularly since the 1940s,
+and newspaper series, puzzle-book collections and large-print acrostic books
 keep the form popular with adult and senior solvers.
 
 ## This implementation

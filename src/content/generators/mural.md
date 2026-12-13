@@ -2,7 +2,7 @@
 title: "Mural"
 blurb: "Collaborative colouring posters — one mandala, stained glass or tiling split into numbered pages that tape into a wall mural; tiles partition the poster exactly, edges register, no page is blank"
 category: colouring
-version: "1.0.1"
+version: "1.1.0"
 ---
 A collaborative colouring poster: one big design split into numbered pages
 that everyone colours, then tapes together into a wall mural.
@@ -47,7 +47,7 @@ teacher-made printables in the 2010s.
 ## This implementation
 
 - **Spec knobs:** `source` (auto, mandala, stained glass, voronoi,
-  isohedral, tessellation, apollonian, zentangle, girih, celtic; a named
+  isohedral, tessellation, apollonian, tanglesampler, girih, celtic; a named
   source is reported as `requested_source`), `pieces` (2–36; the grid is
   the rows × columns with exactly that many pages whose poster is nearest
   square, and when every such grid is a strip longer than 2.5 : 1, as for

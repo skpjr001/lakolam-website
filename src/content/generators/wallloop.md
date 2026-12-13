@@ -47,7 +47,7 @@ Slitherlink and Masyu in the loop family.
 Loops through every cell of a grid are Hamiltonian cycles, studied since
 William Rowan Hamilton's Icosian game of 1857. As a pencil puzzle with walls
 for clues it appears under several names (Vermicelli among them) in Japanese
-puzzle magazines and in printable collections such as Krazydad's.
+puzzle magazines and in printable online collections.
 
 ## This implementation
 

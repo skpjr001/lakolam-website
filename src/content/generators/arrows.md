@@ -33,7 +33,7 @@ its line.
 
 A counting puzzle that looks nothing like a digit grid: the numbers are all
 given, and the work is in the lines that cross the square. It trains the
-same habit as Minesweeper — weighing every clue a choice touches — on a
+same habit as a mine-counting game — weighing every clue a choice touches — on a
 small, tidy board that suits a quick newspaper slot.
 
 ## History

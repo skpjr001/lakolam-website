@@ -36,7 +36,7 @@ very differently on the page, though: bulbs and tubes instead of tanks.
 ## History
 
 Thermometers is a modern Japanese-style logic puzzle, popularised through
-Conceptis and the daily-puzzle sites alongside Aquarium; the two are often
+puzzle publishers and the daily-puzzle sites alongside Aquarium; the two are often
 paired in variety collections.
 
 ## This implementation

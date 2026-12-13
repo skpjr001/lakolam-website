@@ -44,9 +44,8 @@ puzzles used in science and engineering classrooms.
 ## History
 
 Mirror and laser puzzles appear in children's science activity books and in
-puzzle magazines, and became a bestselling physical puzzle in ThinkFun's
-*Laser Maze* (2013), where you place mirrors on a grid to guide a laser to
-its target. The trace form is the older "where does the light come out?"
+puzzle magazines, and in the 2010s became bestselling physical puzzles in
+which you place mirrors on a grid to guide a laser to its target. The trace form is the older "where does the light come out?"
 exercise found in many STEM workbooks.
 
 ## This implementation

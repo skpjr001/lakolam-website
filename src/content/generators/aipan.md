@@ -1,20 +1,21 @@
 ---
-title: "Aipan Rice-Paste Designs"
-blurb: "Aipan: Kumaon-style rice-paste designs on red geru — a symmetric lotus chowki, dotted borders and a vasudhara threshold"
+title: "Aipan-Style Rice-Paste Designs"
+blurb: "Aipan-style rice-paste designs inspired by the folk art of Kumaon, on red geru — a symmetric lotus chowki, dotted borders and a vasudhara threshold"
 category: design
 version: "1.0.0"
 ---
-Designs in the manner of Kumaon aipan: white rice-paste lines and dots on a
+Designs inspired by Kumaon aipan: white rice-paste lines and dots on a
 red ochre ground, a lotus seat in the middle, borders all round and a
 threshold of falling stripes.
 
 ## What it is
 
-A design in the manner of *aipan*, the floor and wall art of Kumaon in the
+A design inspired by *aipan*, the floor and wall art of Kumaon in the
 hills of Uttarakhand, India. A surface is first coated with *geru*, a red
 ochre clay. Then designs are drawn on it with the fingertips in *biswar*,
 a white paste of soaked and ground rice: fine lines, rows of dots, petals
-and creepers. This page builds one such composition. In the middle is a
+and creepers. This page builds a composition in that spirit; it is not a traditional
+aipan. In the middle is a
 *chowki*, a square or round seat-like diagram. Rings of lotus petals,
 dots, waves, ladders and zigzags circle a central dot, and the chowki is
 closed by a scalloped edge, a square frame or an eight-pointed star.

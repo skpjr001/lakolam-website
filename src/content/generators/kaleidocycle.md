@@ -46,9 +46,9 @@ also makes an ideal canvas for art that has to work on a moving surface.
 ## History
 
 The name *kaleidocycle* was coined by Wallace Walker, who designed
-them as paper models in the 1950s, and the 1977 book *M.C. Escher
-Kaleidocycles* by Doris Schattschneider and Wallace Walker made them famous
-by covering them with Escher's interlocking designs. In 2019 mathematicians
+them as paper models in the 1950s, and a 1977 book by Doris
+Schattschneider and Wallace Walker made them famous by covering them with
+interlocking tessellation art. In 2019 mathematicians
 described a new family with a twist, the Möbius kaleidocycles, linking
 the toy to the geometry of curves in space.
 

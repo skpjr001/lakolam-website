@@ -1,5 +1,5 @@
 ---
-title: "Mola Panel"
+title: "Mola-Style Panel"
 blurb: "A mola-style reverse appliqué panel: a bold figure ringed by nested channels of even width, slits in the ground"
 category: design
 version: "1.0.0"

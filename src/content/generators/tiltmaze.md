@@ -43,8 +43,8 @@ do, on a page small enough to solve with a pencil.
 Tilt mazes are one of the families of logic maze collected by Andrea
 Gilbert on her clickmazes site, alongside Robert Abbott's multi-state
 mazes. The idea goes back to hand-held tilting puzzles with rolling balls,
-and ThinkFun's *Tilt* game (a tray of sliders tilted towards a centre hole,
-with 40 challenge cards) brought the "everything moves together" rule to a
+and a commercial table-top game (a tray of sliders tilted towards a centre
+hole, with challenge cards) brought the "everything moves together" rule to a
 table-top puzzle.
 
 ## This implementation

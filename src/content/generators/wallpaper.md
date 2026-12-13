@@ -72,8 +72,8 @@ found all seventeen long before the proof: the tilework of the Alhambra,
 Roman floor mosaics, Chinese lattice windows and Egyptian ceiling
 paintings. William Morris's wallpapers and textiles in 19th-century England
 made the carefully drawn, invisibly seamed repeat an art in its own right,
-and M. C. Escher's notebooks explored the groups after he studied the
-Alhambra. Today the same repeats are made for print-on-demand fabric and
+and twentieth-century graphic artists explored the groups after studying
+the Alhambra. Today the same repeats are made for print-on-demand fabric and
 paper services. The square tile designed to be laid in its own repeat, its
 corner and edge motifs completed by its neighbours, runs from the
 tin-glazed azulejos of Portugal and Spain to the cement encaustic tiles of

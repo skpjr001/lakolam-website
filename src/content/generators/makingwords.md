@@ -37,10 +37,10 @@ keep the whole lesson purposeful.
 ## History
 
 Patricia Cunningham and Dorothy Hall developed Making Words in the early
-1990s as part of the Four Blocks literacy framework; their books of
+1990s as part of a balanced primary literacy framework; their books of
 Making Words lessons are a staple of primary classrooms. Teachers usually
 lead the lesson aloud; this sheet is the independent, printable form.
-Unlike Word Wheel and Spelling Bee — open word hunts round a fixed set of
+Unlike word wheels and letter hives — open word hunts round a fixed set of
 letters — Making Words is a guided lesson: cut-out tiles, boxes by
 length, a ladder of small changes, and a sort by spelling pattern.
 

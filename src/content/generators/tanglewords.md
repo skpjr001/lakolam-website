@@ -51,8 +51,8 @@ remaining cells must still divide into the remaining words.
 Snaking word searches have long run in puzzle magazines as a variant of the
 classic word search (invented by Norman E. Gibat in 1968), under names such
 as snake word search and word snake. The fill-in form, where the words tile
-the whole grid, became widely known through word-tiling games such as the
-New York Times's Strands (2024).
+the whole grid, became widely known through daily word-tiling games of
+the 2020s.
 
 ## This implementation
 

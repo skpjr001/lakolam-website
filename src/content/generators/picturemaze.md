@@ -33,7 +33,7 @@ picture riding the solution instead of the dots.
 
 ## History
 
-Picture mazes (Conceptis's *Maze-a-Pix* among them) turned the plain maze
+Picture mazes, sold by several puzzle publishers, turned the plain maze
 into a colouring reveal, and have been a newspaper and puzzle-book fixture
 since the 2000s.
 

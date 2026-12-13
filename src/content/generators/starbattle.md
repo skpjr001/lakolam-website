@@ -13,8 +13,8 @@ A square grid divided into as many regions as it has rows. The regions are
 the entire clue: there are no numbers anywhere. Exactly one star goes in each
 row, each column and each region, and stars never touch, even at a corner.
 
-The two-star form — sold in newspapers as *Two Not Touch* and the standard
-at championships — uses bigger boards (8×8 to 10×10) and puts exactly two
+The two-star form — printed in newspapers and the standard at
+championships — uses bigger boards (8×8 to 10×10) and puts exactly two
 stars in every row, column and region.
 
 ## How to play
@@ -57,7 +57,7 @@ rows and columns as the only groups.
 ## Purpose
 
 The most-requested modern logic genre the catalogue was missing — a staple of
-Puzzle Baron, GMPuzzles and championship sets. It also exercises a
+puzzle websites, puzzle books and championship sets. It also exercises a
 constraint shape the engine did not have: pure placement with an adjacency
 veto and no numeric clue at all, where the *shape of the regions* carries all
 the information.

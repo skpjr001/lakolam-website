@@ -27,14 +27,14 @@ the line can still be completed — a dead end or a closed loop rules it out.
 
 ## Purpose
 
-A newspaper and book staple (The Times has published collections, and it runs
-daily on puzzle sites) with a distinct feel: a path puzzle driven by counts
+A newspaper and book staple (national newspapers have published collections,
+and it runs daily on puzzle sites) with a distinct feel: a path puzzle driven by counts
 rather than clue numbers inside the grid. It sits between `numberlink`'s
-routing and `battleships`' edge counts.
+routing and `bimaru`'s edge counts.
 
 ## History
 
-Popularised by the Times puzzle pages and Simon Tatham's collection (as
+Popularised by newspaper puzzle pages and Simon Tatham's collection (as
 *Tracks*); the rail-laying theme and edge-count mechanic have run in puzzle
 magazines for decades.
 

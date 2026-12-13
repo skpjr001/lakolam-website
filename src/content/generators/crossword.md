@@ -37,9 +37,9 @@ investment.
 
 ## History
 
-Invented by **Arthur Wynne** — a Liverpudlian journalist — for the *New York
-World*, published 21 December 1913 as a diamond-shaped "Word-Cross". The
-1920s made it a craze; The Times of London capitulated in 1930; the cryptic
+Invented by **Arthur Wynne** — a Liverpudlian journalist — for a New York
+newspaper, published 21 December 1913 as a diamond-shaped "Word-Cross". The
+1920s made it a craze; the London papers had taken it up by 1930; the cryptic
 tradition forked in Britain while American grids standardised on full
 checking and rotational symmetry.
 

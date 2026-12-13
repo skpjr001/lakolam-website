@@ -36,16 +36,16 @@ grid's stretch of nine cells, not across the whole frame row.
 
 ## Purpose
 
-A long-running newspaper and book staple (the Washington Post's Sunday
-feature, dedicated book series) and the one popular sudoku variant that is a
+A long-running newspaper and book staple (a Sunday feature in major
+newspapers, dedicated book series) and the one popular sudoku variant that is a
 change of structure rather than an added rule: 369 cells and 131 groups solved
 as one board. It runs on the same constraint engine as `sudoku`.
 
 ## History
 
 The overlapping "gattai" (merged) form was popularised in Japan in the early
-2000s and spread with the sudoku boom as Samurai Sudoku, the name The Times
-and other papers gave it around 2005.
+2000s and spread with the sudoku boom as Samurai Sudoku, the name British
+newspapers gave it around 2005.
 
 ## This implementation
 

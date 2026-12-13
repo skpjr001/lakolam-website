@@ -30,7 +30,7 @@ vowel-restoration mechanic in the catalogue.
 ## History
 
 Vowelless (or "missing vowels") puzzles are a long-running variety fixture in
-British puzzle magazines like *Puzzler*, and a common novelty in word-puzzle
+British puzzle magazines, and a common novelty in word-puzzle
 books.
 
 ## This implementation

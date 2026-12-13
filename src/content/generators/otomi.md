@@ -1,10 +1,10 @@
 ---
-title: "Otomi Embroidery"
+title: "Otomi-Style Embroidery"
 blurb: "Otomi-style embroidery in the manner of Tenango de Doria: invented satin-stitched creatures and flowers packed densely on white cotton"
 category: design
 version: "1.0.0"
 ---
-A cloth in the manner of the tenangos of Tenango de Doria: invented
+A page inspired by the tenangos of Tenango de Doria: invented
 creatures and flowers, flat silhouettes of satin stitch, crowded edge to
 edge on white cotton.
 

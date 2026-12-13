@@ -2,7 +2,7 @@
 title: "Colour Calendar"
 blurb: "Colouring calendars — a cover and twelve large-print month pages, each under its own mandala, stained glass or tiling to colour; every weekday checked by Zeller's congruence, Easter by Gauss"
 category: colouring
-version: "1.0.1"
+version: "1.1.0"
 ---
 A colouring wall calendar: a cover and twelve large-print months, each
 under its own design to colour.
@@ -50,7 +50,7 @@ bring out new ones every year.
   months from the start month; wraps round), `week_start` (sunday,
   monday), `layout` (wall, desk), `source` (auto gives each month a
   different design in a seeded order; or mandala, stained glass, voronoi,
-  isohedral, tessellation, apollonian, zentangle, girih, celtic for all
+  isohedral, tessellation, apollonian, tanglesampler, girih, celtic for all
   months), `holidays` and `page` (letter, A4). The year is always the spec
   field, never the clock.
 - **Generation:** dates are laid out with a day count from the civil

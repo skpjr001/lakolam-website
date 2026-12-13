@@ -46,8 +46,9 @@ the lines it crosses.
 ## History
 
 Tile Paint (タイルペイント) was published by Nikoli in 1995 and is still in
-its puzzle books. Conceptis sells the same rules as Cross-a-Pix, where the
-finished shading draws a picture, in magazines and apps around the world.
+its puzzle books. The same rules, with the finished shading drawing a
+picture, appear as picture-logic puzzles in magazines and apps around the
+world.
 
 ## This implementation
 

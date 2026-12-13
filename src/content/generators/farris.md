@@ -23,7 +23,7 @@ ways a border can. A **wallpaper** fills the page with one of the seventeen
 plane symmetry groups. A **colour-reversing** wallpaper uses two colours,
 and some of its motions swap them: turn or reflect the pattern and dark
 lands exactly on light — the counterchange effect of tiles, textiles and
-Escher's prints.
+woodcut prints.
 
 ## How to use it
 
@@ -53,8 +53,8 @@ The seventeen wallpaper groups were classified by Evgraf Fedorov (1891) and
 George Pólya (1924); the seven frieze groups and the rosette groups (cyclic
 and dihedral) complete the plane's discrete symmetries. Two-colour
 (counterchange) groups were studied by Heinrich Heesch and by A. V.
-Shubnikov (*Symmetry and Antisymmetry of Finite Figures*, 1951); M. C.
-Escher's notebooks of the 1930s–40s explore them by hand. The method here
+Shubnikov (*Symmetry and Antisymmetry of Finite Figures*, 1951), and
+twentieth-century artists explored them by hand. The method here
 — building a symmetric function by summing symmetrised waves, written
 `zⁿ z̄ᵐ` for rosettes and plane waves `E_nm` in lattice coordinates for
 wallpapers — is Frank A. Farris's, from *Creating Symmetry: The Artful

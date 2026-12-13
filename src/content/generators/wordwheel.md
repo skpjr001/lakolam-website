@@ -30,8 +30,8 @@ was right.
 
 ## History
 
-Word wheels spread through *The Guardian*, *The Times* and *The Washington
-Post* through the 1990s and 2000s, and multiplied on mobile puzzle apps. The
+Word wheels spread through British and American newspapers through the
+1990s and 2000s, and multiplied on mobile puzzle apps. The
 form descends from the older "how many words" letter games.
 
 ## This implementation
