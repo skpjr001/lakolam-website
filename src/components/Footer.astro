@@ -25,6 +25,9 @@ const columns = [
       { href: '/brand/', label: 'Brand kit' },
       { href: '/sponsor/', label: 'Sponsor a slot' },
       { href: '/#contact', label: 'Contact' },
+      { href: '/privacy/', label: 'Privacy policy' },
+      { href: '/terms/', label: 'Terms and conditions' },
+      { href: '#cookie-settings', label: 'Cookie settings', cookieSettings: true },
     ],
   },
   {
@@ -61,6 +64,7 @@ const columns = [
                   href={link.href}
                   target={link.href.startsWith('http') ? '_blank' : undefined}
                   rel={link.href.startsWith('http') ? 'noopener noreferrer' : undefined}
+                  data-cookie-settings={link.cookieSettings ? '' : undefined}
                   class="text-ink-muted hover:text-ink break-words no-underline"
                 >
                   {link.label}

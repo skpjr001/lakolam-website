@@ -45,6 +45,8 @@ const PAGES = [
   { path: '/mcp/', file: 'mcp/index.html', title: 'Lakolam for AI agents — the MCP server' },
   { path: '/brand/', file: 'brand/index.html', title: 'Brand kit' },
   { path: '/sponsor/', file: 'sponsor/index.html', title: 'Sponsor a slot' },
+  { path: '/privacy/', file: 'privacy/index.html', title: 'Privacy policy' },
+  { path: '/terms/', file: 'terms/index.html', title: 'Terms and conditions' },
 ];
 
 const abs = (path) => new URL(path, SITE_URL).href;

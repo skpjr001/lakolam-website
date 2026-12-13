@@ -1,0 +1,122 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../lib/site';
+import * as ld from '../lib/jsonld';
+
+const title = 'Terms and conditions — Lakolam';
+const description =
+  'The terms for using www.lakolam.com: what the site offers, how you may use the pages you generate, the open-source licence of the engine, and the usual limits.';
+const updated = '13 December 2026';
+
+const pageUrl = new URL(Astro.url.pathname, Astro.site).href;
+const jsonLd = [
+  ld.breadcrumbs(pageUrl, [
+    { name: 'Home', path: '/' },
+    { name: 'Terms and conditions', path: '/terms/' },
+  ]),
+];
+
+const h2 = 'mt-10 text-xl font-bold tracking-tight';
+const p = 'text-ink-muted mt-3 leading-relaxed';
+const li = 'text-ink-muted leading-relaxed';
+const a = 'text-accent underline';
+---
+
+<Base title={title} description={description} jsonLd={jsonLd}>
+  <article class="mx-auto max-w-3xl px-4 py-14 sm:px-6">
+    <h1 class="text-3xl font-bold tracking-tight">Terms and conditions</h1>
+    <p class="text-ink-muted mt-2 text-sm">Last updated {updated}</p>
+
+    <p class={p}>
+      These terms apply to your use of this website, <strong class="text-ink">www.lakolam.com</strong>{' '}
+      ("the site"), run by {SITE.name} ("we", "us"). By using the site you agree to them. If you
+      don't agree, please don't use the site.
+    </p>
+
+    <h2 class={h2}>What the site is</h2>
+    <p class={p}>
+      The site describes the Lakolam engine and its generators, shows sample pages, and links to
+      the browser studio, the MCP server and other Lakolam services. Those services may have
+      terms of their own, which apply when you use them.
+    </p>
+
+    <h2 class={h2}>Using the pages you generate</h2>
+    <p class={p}>
+      Pages you make with Lakolam (puzzles, mazes, designs, worksheets, paper and the like) are
+      yours to use: print them, share them, use them in a classroom, or include them in your own
+      products, including printed books for sale. You are responsible for how you use them and
+      for any titles, text or other material you add.
+    </p>
+
+    <h2 class={h2}>The engine's licence</h2>
+    <p class={p}>
+      The Lakolam engine is open-source software, available under the MIT licence or the Apache
+      License 2.0, at your option. Those licences, not these terms, govern your use of the
+      software itself.
+    </p>
+
+    <h2 class={h2}>The site's content</h2>
+    <p class={p}>
+      The text, logo and brand on this site belong to {SITE.name}. You may quote and link to the
+      site, and use the brand assets as the{' '}
+      <a href="/brand/" class={a}>brand kit</a> describes. Please don't present the site's
+      content as your own or suggest that we endorse you without asking. Some parts of the site
+      include third-party material under its own licence, which is credited where it appears.
+    </p>
+
+    <h2 class={h2}>Acceptable use</h2>
+    <p class={p}>When using the site, please don't:</p>
+    <ul class="mt-3 list-disc space-y-2 pl-6">
+      <li class={li}>break the law, or infringe anyone else's rights;</li>
+      <li class={li}>
+        try to disrupt, overload or gain unauthorised access to the site or the systems behind
+        it;
+      </li>
+      <li class={li}>
+        scrape or crawl the site in a way that puts undue load on it (the markdown twins and{' '}
+        <a href="/llms.txt" class={a}>llms.txt</a> are there for automated readers);
+      </li>
+      <li class={li}>use the site to send spam or malware.</li>
+    </ul>
+
+    <h2 class={h2}>No warranty</h2>
+    <p class={p}>
+      The site and the pages shown on it are provided "as is", without warranties of any kind,
+      express or implied, including fitness for a particular purpose. We work hard to make every
+      puzzle correct, but we can't promise the site will always be available, error-free or
+      suitable for your needs. Check pages before you print or publish them.
+    </p>
+
+    <h2 class={h2}>Limitation of liability</h2>
+    <p class={p}>
+      To the fullest extent the law allows, {SITE.name} is not liable for any indirect,
+      incidental or consequential loss, or for any loss of profit, data or goodwill, arising
+      from your use of the site. Nothing in these terms limits liability that cannot be limited
+      by law.
+    </p>
+
+    <h2 class={h2}>Links to other sites</h2>
+    <p class={p}>
+      The site links to other websites and services. We don't control them and aren't
+      responsible for their content or their privacy practices.
+    </p>
+
+    <h2 class={h2}>Privacy</h2>
+    <p class={p}>
+      How we handle data, including analytics cookies, is explained in the{' '}
+      <a href="/privacy/" class={a}>privacy policy</a>.
+    </p>
+
+    <h2 class={h2}>Changes to these terms</h2>
+    <p class={p}>
+      We may update these terms. The new version will be posted here with a new date at the
+      top; using the site after that means you accept the updated terms.
+    </p>
+
+    <h2 class={h2}>Contact</h2>
+    <p class={p}>
+      Questions about these terms:{' '}
+      <a href={`mailto:${SITE.contact.email}`} class={a}>{SITE.contact.email}</a>.
+    </p>
+  </article>
+</Base>

@@ -1,0 +1,154 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../lib/site';
+import * as ld from '../lib/jsonld';
+
+const title = 'Privacy policy — Lakolam';
+const description =
+  'What www.lakolam.com collects and why: no accounts, analytics (Google Analytics, Microsoft Clarity) only if you accept, and how to change your choice or ask for your data.';
+const updated = '13 December 2026';
+
+const pageUrl = new URL(Astro.url.pathname, Astro.site).href;
+const jsonLd = [
+  ld.breadcrumbs(pageUrl, [
+    { name: 'Home', path: '/' },
+    { name: 'Privacy policy', path: '/privacy/' },
+  ]),
+];
+
+const h2 = 'mt-10 text-xl font-bold tracking-tight';
+const p = 'text-ink-muted mt-3 leading-relaxed';
+const li = 'text-ink-muted leading-relaxed';
+const cell = 'border-line border-t px-3 py-2 align-top';
+---
+
+<Base title={title} description={description} jsonLd={jsonLd}>
+  <article class="mx-auto max-w-3xl px-4 py-14 sm:px-6">
+    <h1 class="text-3xl font-bold tracking-tight">Privacy policy</h1>
+    <p class="text-ink-muted mt-2 text-sm">Last updated {updated}</p>
+
+    <p class={p}>
+      This policy covers this website, <strong class="text-ink">www.lakolam.com</strong>. It
+      explains what is collected when you visit, why, and the choices you have. The short
+      version: there are no accounts, no forms and no advertising here, and analytics run only
+      if you accept them.
+    </p>
+
+    <h2 class={h2}>Who we are</h2>
+    <p class={p}>
+      {SITE.name} is a generative engine for printable designs, mazes and puzzles. For anything
+      about this policy or your data, write to{' '}
+      <a href={`mailto:${SITE.contact.email}`} class="text-accent underline">{SITE.contact.email}</a>.
+    </p>
+
+    <h2 class={h2}>What is collected</h2>
+    <p class={p}><strong class="text-ink">Always, to serve the site.</strong>{' '}
+      The site is hosted on Cloudflare. To deliver pages and protect the site from abuse,
+      Cloudflare processes technical data such as your IP address, browser type and the pages
+      requested. We do not use this to identify you.
+    </p>
+    <p class={p}><strong class="text-ink">In your browser, for the site to work.</strong>{' '}
+      Two settings are stored in your browser's local storage: your light or dark theme
+      (<code class="font-mono text-sm">lakolam-theme</code>) and your cookie choice
+      (<code class="font-mono text-sm">lakolam-consent</code>). They never leave your device
+      and need no consent.
+    </p>
+    <p class={p}><strong class="text-ink">Only if you accept analytics.</strong>{' '}
+      If you choose "Accept analytics", two services load:
+    </p>
+    <ul class="mt-3 list-disc space-y-2 pl-6">
+      <li class={li}>
+        <strong class="text-ink">Google Analytics</strong> (Google) counts visits and measures
+        which pages are used, from data such as pages viewed, approximate location, device and
+        browser.
+      </li>
+      <li class={li}>
+        <strong class="text-ink">Microsoft Clarity</strong> (Microsoft) shows how pages are used
+        through heatmaps and session recordings of clicks, scrolling and mouse movement, so we
+        can see where the site is confusing. Clarity masks text you type by default.
+      </li>
+    </ul>
+    <p class={p}>
+      If you reject, or make no choice, neither service loads and none of their cookies are set.
+    </p>
+
+    <h2 class={h2}>Cookies</h2>
+    <p class={p}>These cookies are set only after you accept analytics:</p>
+    <div class="border-line mt-4 overflow-x-auto rounded-xl border">
+      <table class="w-full text-left text-sm">
+        <thead class="bg-surface-raised">
+          <tr><th class="px-3 py-2">Cookie</th><th class="px-3 py-2">Set by</th><th class="px-3 py-2">Purpose</th><th class="px-3 py-2">Lasts</th></tr>
+        </thead>
+        <tbody class="text-ink-muted">
+          <tr><td class={cell}><code class="font-mono">_ga</code>, <code class="font-mono">_ga_*</code></td><td class={cell}>Google Analytics</td><td class={cell}>Tell visits apart and keep a session</td><td class={cell}>Up to 2 years</td></tr>
+          <tr><td class={cell}><code class="font-mono">_clck</code></td><td class={cell}>Microsoft Clarity</td><td class={cell}>Keep the same Clarity user ID across visits</td><td class={cell}>1 year</td></tr>
+          <tr><td class={cell}><code class="font-mono">_clsk</code></td><td class={cell}>Microsoft Clarity</td><td class={cell}>Join page views into one session recording</td><td class={cell}>1 day</td></tr>
+          <tr><td class={cell}><code class="font-mono">CLID</code>, <code class="font-mono">MUID</code>, <code class="font-mono">ANONCHK</code>, <code class="font-mono">SM</code></td><td class={cell}>Microsoft Clarity / Microsoft</td><td class={cell}>Identify the browser to Clarity and Microsoft services</td><td class={cell}>Session up to 1 year</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class={p}>
+      Durations are the services' defaults and may change; your browser shows the exact expiry.
+    </p>
+
+    <h2 class={h2}>Change your choice</h2>
+    <p class={p}>
+      You can change your mind at any time. Withdrawing consent stops the analytics and deletes
+      their cookies on this site.
+    </p>
+    <button
+      type="button"
+      data-cookie-settings
+      class="border-line hover:border-accent-dim text-ink mt-4 rounded-full border px-4 py-1.5 text-sm transition-colors"
+    >
+      Cookie settings
+    </button>
+
+    <h2 class={h2}>How the data is used and shared</h2>
+    <p class={p}>
+      Analytics data is used only to understand and improve this website. We do not sell it, do
+      not use it for advertising and do not combine it with other data to identify you. Google
+      and Microsoft process it as our service providers, under their own terms, and may process
+      it outside your country, including in the United States. See{' '}
+      <a href="https://policies.google.com/privacy" class="text-accent underline" target="_blank" rel="noopener noreferrer">Google's privacy policy</a>{' '}
+      and the{' '}
+      <a href="https://privacy.microsoft.com/privacystatement" class="text-accent underline" target="_blank" rel="noopener noreferrer">Microsoft privacy statement</a>.
+    </p>
+
+    <h2 class={h2}>How long it is kept</h2>
+    <p class={p}>
+      Analytics data is kept only as long as the services' retention settings allow. By default,
+      Google Analytics keeps event data for up to 14 months and Clarity keeps session recordings
+      for about 30 days.
+    </p>
+
+    <h2 class={h2}>Your rights</h2>
+    <p class={p}>
+      Depending on where you live (for example under the GDPR in the EU and UK), you can ask to
+      access, correct or delete personal data about you, object to or restrict its use, and
+      withdraw consent at any time. Analytics runs on your consent; serving the site and keeping
+      it secure rely on our legitimate interest in running it. To make a request, email{' '}
+      <a href={`mailto:${SITE.contact.email}`} class="text-accent underline">{SITE.contact.email}</a>.
+      You may also complain to your local data protection authority.
+    </p>
+
+    <h2 class={h2}>Children</h2>
+    <p class={p}>
+      Many pages here are made for children to print and use, but the site itself does not ask
+      anyone for personal information. Analytics loads only when someone accepts it on the
+      device; we do not knowingly collect personal data from children.
+    </p>
+
+    <h2 class={h2}>Other Lakolam services</h2>
+    <p class={p}>
+      This policy covers www.lakolam.com. The browser studio, the MCP server and the mobile app
+      are separate services, and their own notices apply to them.
+    </p>
+
+    <h2 class={h2}>Changes to this policy</h2>
+    <p class={p}>
+      If this policy changes, the new version will be posted here with a new date at the top.
+      See also the <a href="/terms/" class="text-accent underline">terms and conditions</a>.
+    </p>
+  </article>
+</Base>

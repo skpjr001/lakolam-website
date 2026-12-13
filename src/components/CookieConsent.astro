@@ -1,0 +1,64 @@
+---
+// The cookie banner. Analytics (Google Analytics, Microsoft Clarity) load only
+// after "Accept"; the choice is kept in localStorage (`lakolam-consent`) and the
+// loader in Base.astro's head reads it before anything else runs. Any element
+// with `data-cookie-settings` (the footer link, the privacy page's button)
+// opens the banner again.
+---
+
+<div
+  id="cookie-banner"
+  role="region"
+  aria-label="Cookie choice"
+  hidden
+  class="border-line bg-surface-raised text-ink fixed inset-x-3 bottom-3 z-50 mx-auto max-w-2xl rounded-2xl border p-4 shadow-lg sm:inset-x-6 sm:p-5"
+>
+  <p class="text-sm leading-relaxed">
+    We'd like to use analytics cookies (Google Analytics and Microsoft Clarity) to learn which
+    pages people use and where the site gets in the way. They stay off unless you accept.{' '}
+    <a href="/privacy/" class="text-accent underline">Privacy policy</a>
+  </p>
+  <div class="mt-3 flex flex-wrap gap-2">
+    <button
+      type="button"
+      data-consent="granted"
+      class="bg-accent hover:bg-accent-strong rounded-full px-4 py-1.5 text-sm font-semibold text-white transition-colors dark:text-[#0e100f]"
+    >
+      Accept analytics
+    </button>
+    <button
+      type="button"
+      data-consent="denied"
+      class="border-line hover:border-accent-dim text-ink rounded-full border px-4 py-1.5 text-sm transition-colors"
+    >
+      Reject
+    </button>
+  </div>
+</div>
+
+<script is:inline>
+  (() => {
+    const banner = document.getElementById('cookie-banner');
+    if (!banner || !window.lakolamConsent) return;
+    const show = () => {
+      banner.hidden = false;
+    };
+    const hide = () => {
+      banner.hidden = true;
+    };
+    if (window.lakolamConsent.get() === null) show();
+    banner.querySelectorAll('[data-consent]').forEach((b) =>
+      b.addEventListener('click', () => {
+        hide();
+        window.lakolamConsent.set(b.getAttribute('data-consent'));
+      }),
+    );
+    document.querySelectorAll('[data-cookie-settings]').forEach((el) =>
+      el.addEventListener('click', (e) => {
+        e.preventDefault();
+        show();
+        banner.querySelector('[data-consent="granted"]')?.focus();
+      }),
+    );
+  })();
+</script>
